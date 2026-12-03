@@ -1,0 +1,105 @@
+{
+  "name": "Ufuq IPA",
+  "identifier": "com.ufuq.ipa.source",
+  "sourceURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/repo.json",
+  "iconURL": "https://avatars.githubusercontent.com/u/253528472?v=4",
+  "apps": [
+    {
+      "name": "Cinema Box",
+      "bundleIdentifier": "co.albox.cinema",
+      "developerName": "Unknown",
+      "localizedDescription": "Cinema Box — 4.6.8",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/cinema-box.png",
+      "version": "4.6.8",
+      "versionDate": "2026-12-03",
+      "versionDescription": "Cinema Box — 4.6.8",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/cinema-box.ipa",
+      "size": 28315562,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "4.6.8",
+          "buildVersion": "31",
+          "date": "2026-12-03",
+          "localizedDescription": "Cinema Box — 4.6.8",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/cinema-box.ipa",
+          "size": 28315562,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "GTA V عربي",
+      "bundleIdentifier": "com.macport.gtav",
+      "developerName": "Unknown",
+      "localizedDescription": "GTA V عربي — 1.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/gta-v-arabic.png",
+      "version": "1.0",
+      "versionDate": "2026-12-03",
+      "versionDescription": "GTA V عربي — 1.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/gta-v-arabic.ipa",
+      "size": 206016648,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-03",
+          "localizedDescription": "GTA V عربي — 1.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/gta-v-arabic.ipa",
+          "size": 206016648,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "ofuqgram",
+      "bundleIdentifier": "com.burbn.ofuqgram",
+      "developerName": "Unknown",
+      "localizedDescription": "ofuqgram — 457.0.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/ofuqgram.png",
+      "version": "457.0.0",
+      "versionDate": "2026-12-03",
+      "versionDescription": "ofuqgram — 457.0.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ofuqgram.ipa",
+      "size": 413161930,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "457.0.0",
+          "buildVersion": "1120547232",
+          "date": "2026-12-03",
+          "localizedDescription": "ofuqgram — 457.0.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ofuqgram.ipa",
+          "size": 413161930,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Cinemana",
+      "bundleIdentifier": "com.shabakaty.cinemanaa",
+      "developerName": "Unknown",
+      "localizedDescription": "Cinemana — 5.0.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/cinemana.png",
+      "version": "5.0.0",
+      "versionDate": "2026-12-03",
+      "versionDescription": "Cinemana — 5.0.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/cinemana.ipa",
+      "size": 51455888,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "5.0.0",
+          "buildVersion": "8",
+          "date": "2026-12-03",
+          "localizedDescription": "Cinemana — 5.0.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/cinemana.ipa",
+          "size": 51455888,
+          "minOSVersion": "10.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
