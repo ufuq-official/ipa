@@ -130,6 +130,24 @@ def main():
                 print("Failed:",errors[-1])
             finally:
                 path.unlink(missing_ok=True)
+    # Editorial overrides survive re-indexing and apply to already published apps.
+    override_path=ROOT/"app-overrides.json"
+    overrides=json.loads(override_path.read_text()) if override_path.exists() else {}
+    for bundle, override in overrides.items():
+        app=entries.get(bundle)
+        if not app: continue
+        if override.get("name"):
+            previous=app.get("name","")
+            app["name"]=override["name"]
+            if previous:
+                for key in ("localizedDescription","versionDescription","subtitle"):
+                    if isinstance(app.get(key),str):
+                        app[key]=app[key].replace(previous,app["name"])
+                for version in app.get("versions",[]):
+                    if isinstance(version.get("localizedDescription"),str):
+                        version["localizedDescription"]=version["localizedDescription"].replace(previous,app["name"])
+        if override.get("iconURL"):
+            app["iconURL"]=override["iconURL"]
     manifest["apps"]=list(entries.values())
     manifest_path.write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n")
     state_path.write_text(json.dumps(state,indent=2,sort_keys=True)+"\n")

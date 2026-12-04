@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'catalog.json'
+      - 'app-overrides.json'
       - 'scripts/sync_catalog.py'
       - '.github/workflows/sync-catalog.yml'
   release:
