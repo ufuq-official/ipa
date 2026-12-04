@@ -37,8 +37,16 @@ async def main():
     if cfgpath.exists():
         cfg=json.loads(cfgpath.read_text(encoding="utf-8"))
     else:
-        cfg={"api_id":int(input("Telegram API ID: ").strip()),"api_hash":getpass.getpass("Telegram API hash (hidden): ").strip()}
-        if not re.fullmatch(r"[0-9a-fA-F]{32}",cfg["api_hash"]): raise ValueError("Invalid API hash")
+        while True:
+            api_id=input("Telegram API ID: ").strip()
+            if re.fullmatch(r"[0-9]+",api_id) and int(api_id)>0: break
+            print("Enter the numeric API ID only.")
+        while True:
+            print("Copy only the 32-character API hash from my.telegram.org. Input is hidden.")
+            api_hash=getpass.getpass("Telegram API hash (hidden): ").strip()
+            if re.fullmatch(r"[0-9a-fA-F]{32}",api_hash): break
+            print(f"Invalid hash format (received {len(api_hash)} characters; expected 32 hexadecimal characters). Try again. Ctrl+C to stop.")
+        cfg={"api_id":int(api_id),"api_hash":api_hash}
         save(cfgpath,cfg)
     print("Only your own @ofuq_ipa channel is enabled. Mark authorized IPA posts with #publish.")
     print("The marker authorizes public redistribution of the file AND any associated artwork.")
