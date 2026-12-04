@@ -2,8 +2,8 @@
 import asyncio, base64, binascii, pathlib, re, subprocess, time
 from dataclasses import dataclass
 from urllib.parse import urlsplit, parse_qs
-from telethon import TelegramClient, connection
-from telethon.tl.functions import PingRequest
+from telethon import TelegramClient, connection, errors
+from telethon.tl.functions.help import GetConfigRequest
 
 @dataclass(frozen=True)
 class Route:
@@ -67,6 +67,18 @@ def local_routes(home):
 class RotateProxy(ConnectionError):
     pass
 
+def safe_error(exc):
+    message=getattr(exc,"message","")
+    return type(exc).__name__ + (": "+message if isinstance(message,str) and re.fullmatch(r"[A-Z][A-Z0-9_]{1,80}",message) else "")
+
+def route_failure(exc):
+    # Only connection-stage errors are eligible for failover.
+    # Do not rotate around API credential errors or rate limits.
+    message=str(getattr(exc,"message","")).upper()
+    if isinstance(exc,errors.FloodError) or "API_ID" in message or "API_HASH" in message or "FLOOD" in message:
+        return False
+    return isinstance(exc,(OSError,asyncio.TimeoutError,ValueError,errors.BadRequestError,errors.ServerError))
+
 class ProxyPool:
     def __init__(self,routes,cfg,session):
         self.routes=routes
@@ -100,11 +112,11 @@ class ProxyPool:
     @staticmethod
     async def ping(client):
         start=time.monotonic()
-        await asyncio.wait_for(client(PingRequest(time.time_ns() % (2**63-1))),8)
+        await asyncio.wait_for(client(GetConfigRequest()),12)
         return (time.monotonic()-start)*1000
     async def open_one(self,route):
         options=route.options() if route is not None else {}
-        client=TelegramClient(self.session,self.cfg["api_id"],self.cfg["api_hash"],timeout=8,connection_retries=0,request_retries=0,auto_reconnect=False,receive_updates=False,**options)
+        client=TelegramClient(self.session,self.cfg["api_id"],self.cfg["api_hash"],timeout=8,connection_retries=0,request_retries=1,raise_last_call_error=True,auto_reconnect=False,receive_updates=True,flood_sleep_threshold=0,**options)
         try:
             await asyncio.wait_for(client.connect(),20)
             ms=await self.ping(client)
@@ -121,7 +133,9 @@ class ProxyPool:
             print("Testing Telegram route:",label,flush=True)
             try:
                 client,ms=await self.open_one(route)
-            except (OSError,asyncio.TimeoutError,ValueError):
+            except Exception as exc:
+                if not route_failure(exc): raise
+                print("Route rejected:",label,safe_error(exc),flush=True)
                 self.cooldown[route]=time.monotonic()+60
                 continue
             # An idle optimization is accepted only after an actual Telegram ping.
@@ -132,7 +146,9 @@ class ProxyPool:
                 await client.disconnect()
                 try:
                     client,ms=await self.open_one(old);route=old
-                except (OSError,asyncio.TimeoutError,ValueError):
+                except Exception as exc:
+                    if not route_failure(exc): raise
+                    print("Previous route unavailable:",safe_error(exc),flush=True)
                     self.cooldown[old]=time.monotonic()+60
                     continue
             self.active=route;self.preferred=None;self.previous=None
@@ -144,7 +160,12 @@ class ProxyPool:
         end=time.monotonic()+seconds
         while time.monotonic()<end:
             await asyncio.sleep(min(20,max(0,end-time.monotonic())))
-            ms=await self.ping(client)
+            try:
+                ms=await self.ping(client)
+            except Exception as exc:
+                if not route_failure(exc): raise
+                self.failed()
+                raise RotateProxy("Telegram health check failed: "+safe_error(exc)) from None
             ranked=await self.rank()
             print(f"Telegram RPC ping: {ms:.0f} ms | reachable candidate endpoints: {len(ranked)}",flush=True)
             if self.active is None or not ranked or time.monotonic()-self.last_switch<120:continue

@@ -20,3 +20,30 @@ class ProxyTests(unittest.TestCase):
         self.assertEqual(len(routes),1)
         self.assertEqual(routes[0].mode,"plain")
         self.assertEqual(skipped["invalid"],1)
+
+from unittest.mock import AsyncMock
+from telethon import errors
+from proxy_manager import ProxyPool, Route, route_failure
+
+class FailoverTests(unittest.IsolatedAsyncioTestCase):
+    def test_error_classification(self):
+        self.assertTrue(route_failure(errors.BadRequestError(None,"CONNECTION_NOT_INITED")))
+        self.assertFalse(route_failure(errors.BadRequestError(None,"API_ID_INVALID")))
+        self.assertFalse(route_failure(errors.FloodError(None,"FLOOD_WAIT")))
+    async def test_bad_request_tries_next_route(self):
+        a=Route("one.example",443,"ab"*16,"plain")
+        b=Route("two.example",443,"cd"*16,"plain")
+        pool=ProxyPool([a,b],{"api_id":1,"api_hash":"a"*32},"unused")
+        pool.rank=AsyncMock(return_value=[a,b])
+        client=object()
+        pool.open_one=AsyncMock(side_effect=[errors.BadRequestError(None,"CONNECTION_NOT_INITED"),(client,42)])
+        self.assertIs(await pool.connect(),client)
+        self.assertEqual(pool.active,b)
+        self.assertIn(a,pool.cooldown)
+    async def test_credentials_error_stops(self):
+        a=Route("one.example",443,"ab"*16,"plain")
+        pool=ProxyPool([a],{"api_id":1,"api_hash":"a"*32},"unused")
+        pool.rank=AsyncMock(return_value=[a])
+        pool.open_one=AsyncMock(side_effect=errors.BadRequestError(None,"API_ID_INVALID"))
+        with self.assertRaises(errors.BadRequestError):
+            await pool.connect()

@@ -8,8 +8,8 @@ CHANNEL="ofuq_ipa"
 HOME=pathlib.Path(os.environ["LOCALAPPDATA"])/"UfuqIPA"/"Telegram"
 HOME.mkdir(parents=True,exist_ok=True)
 
-VERSION="1.4"
-from proxy_manager import ProxyPool, RotateProxy, local_routes
+VERSION="1.4.1"
+from proxy_manager import ProxyPool, RotateProxy, local_routes, safe_error
 
 def gh(*args):
     return subprocess.check_output(["gh",*args],text=True,encoding="utf-8")
@@ -237,7 +237,7 @@ if __name__=="__main__":
             print("Stopped.",flush=True)
         except Exception as e:
             # Avoid displaying credentials or full exception payloads from remote APIs.
-            print("FAILED:",type(e).__name__,flush=True)
+            print("FAILED:",safe_error(e),flush=True)
             if isinstance(e,RuntimeError): print(str(e),flush=True)
             print("Check the last numbered stage above. No need to reinstall Python.",flush=True)
             sys.exit(1)
