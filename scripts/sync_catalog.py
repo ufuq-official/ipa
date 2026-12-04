@@ -1,5 +1,5 @@
 """Synchronize catalog entries from actual published release assets; never execute IPA contents."""
-import json, os, pathlib, plistlib, re, struct, subprocess, tempfile, zipfile, zlib
+import hashlib, json, os, pathlib, plistlib, re, struct, subprocess, tempfile, zipfile, zlib
 from io import BytesIO
 from PIL import Image
 import numpy as np
@@ -30,41 +30,111 @@ def decode_icon(raw):
     a[:,:,:3] = np.minimum(255,(a[:,:,:3]*255+alpha//2)//np.maximum(alpha,1))
     return Image.fromarray(a.astype("uint8"),"RGBA")
 
+
+def icon_names(plist):
+    names = set()
+    def walk(obj):
+        if isinstance(obj, dict):
+            for k,v in obj.items():
+                if k in ("CFBundleIconFiles","CFBundleIconFile","CFBundleIconName"):
+                    for item in v if isinstance(v,list) else [v]:
+                        if isinstance(item,str): names.add(pathlib.PurePosixPath(item).stem.lower())
+                elif isinstance(v,(list,dict)): walk(v)
+        elif isinstance(obj,list):
+            for v in obj: walk(v)
+    walk(plist)
+    return names
+
+def best_icon(z, root, plist, hint=None):
+    names = icon_names(plist)
+    best, score = None, (0,0)
+    for info in z.infolist():
+        p = info.filename
+        base = pathlib.PurePosixPath(p).name
+        stem = pathlib.PurePosixPath(base).stem.lower()
+        direct = p.startswith(root) and "/" not in p[len(root):]
+        match = (direct and (base == hint or any(stem == n or stem.startswith(n+"@") or stem.startswith(n+"~") or (n=="appicon" and stem.startswith(n)) for n in names) or re.match(r"^(appicon|icon)(?:[0-9@_~.-]|$)",stem))) or p in ("iTunesArtwork","iTunesArtwork@2x")
+        if not match or info.file_size > 25*1024*1024 or info.is_dir(): continue
+        try:
+            im = decode_icon(z.read(info))
+            w,h = im.size
+            if min(w,h)<32 or max(w,h)>4096 or max(w,h)/min(w,h)>1.2: continue
+            rank = (min(w,h), int(base==hint))
+            if rank>score: best,score=im,rank
+        except Exception as e:
+            print("Icon skipped:",base,type(e).__name__)
+    return best
+
 def main():
-    release = json.loads(gh("api",f"repos/{REPO}/releases/tags/{TAG}"))
+    release=json.loads(gh("api",f"repos/{REPO}/releases/tags/{TAG}"))
     if release["draft"]: raise RuntimeError("Release is a draft")
-    assets = {a["name"]:a for a in release["assets"] if a["state"]=="uploaded"}
-    catalog = json.loads((ROOT/"catalog.json").read_text())
-    manifest_path = ROOT/"repo.json"
-    manifest = json.loads(manifest_path.read_text())
-    entries = {a["bundleIdentifier"]:a for a in manifest["apps"]}
+    assets=json.loads(gh("api","--paginate","--slurp",f"repos/{REPO}/releases/{release['id']}/assets?per_page=100"))
+    assets=sorted((a for page in assets for a in page if a["state"]=="uploaded" and a["name"].lower().endswith(".ipa")),key=lambda a:(a["created_at"],a["id"]))
+    catalog=json.loads((ROOT/"catalog.json").read_text())
+    manifest_path=ROOT/"repo.json"
+    state_path=ROOT/"published-assets.json"
+    manifest=json.loads(manifest_path.read_text())
+    state=json.loads(state_path.read_text()) if state_path.exists() else {}
+    entries={a["bundleIdentifier"]:a for a in manifest["apps"]}
+    known_urls={v.get("downloadURL") for a in entries.values() for v in [a,*a.get("versions",[])]}
     (ROOT/"icons").mkdir(exist_ok=True)
+    errors=[]
     with tempfile.TemporaryDirectory() as tmp:
-        for row in catalog:
-            slug = row["slug"]
-            asset = assets.get(slug+".ipa") or assets.get(row["file"])
-            if not asset:
-                print("Pending:",slug); continue
-            path = pathlib.Path(tmp)/(slug+".ipa")
-            subprocess.run(["gh","release","download",TAG,"--repo",REPO,"--pattern",asset["name"],"--output",str(path)],check=True)
-            if path.stat().st_size != asset["size"]: raise RuntimeError("Download size mismatch: "+slug)
-            with zipfile.ZipFile(path) as z:
-                pl = next(n for n in z.namelist() if re.fullmatch(r"Payload/[^/]+\.app/Info\.plist",n))
-                d = plistlib.loads(z.read(pl))
-                if d["CFBundleIdentifier"] != row["bundleIdentifier"]: raise RuntimeError("Bundle mismatch: "+slug)
-                image = decode_icon(z.read(pl[:-10]+row["iconFile"]))
-                image.save(ROOT/"icons"/(slug+".png"),optimize=True)
-            path.unlink()
-            version, build = str(d["CFBundleShortVersionString"]),str(d["CFBundleVersion"])
-            date = asset["created_at"][:10]
-            name = row["name"]
-            url = asset["browser_download_url"]
-            osmin = str(d.get("MinimumOSVersion","10.0"))
-            desc = name+" — "+version
-            app = entries.get(row["bundleIdentifier"],{})
-            app.update(dict(name=name,bundleIdentifier=row["bundleIdentifier"],developerName=app.get("developerName","Unknown"),localizedDescription=desc,iconURL=RAW+"icons/"+slug+".png",version=version,versionDate=date,versionDescription=desc,downloadURL=url,size=asset["size"],minOSVersion=osmin,versions=[dict(version=version,buildVersion=build,date=date,localizedDescription=desc,downloadURL=url,size=asset["size"],minOSVersion=osmin)]))
-            entries[row["bundleIdentifier"]]=app
-            print("Ready:",slug,image.size)
+        for asset in assets:
+            aid=str(asset["id"])
+            url=asset["browser_download_url"]
+            digest=asset.get("digest") or str(asset["size"])
+            if state.get(aid)==digest: continue
+            if aid not in state and url in known_urls:
+                state[aid]=digest
+                continue
+            path=pathlib.Path(tmp)/"package.ipa"
+            try:
+                subprocess.run(["gh","release","download",TAG,"--repo",REPO,"--pattern",asset["name"],"--output",str(path)],check=True)
+                if path.stat().st_size!=asset["size"]: raise ValueError("size mismatch")
+                if asset.get("digest","").startswith("sha256:"):
+                    with path.open("rb") as f: sha=hashlib.file_digest(f,"sha256").hexdigest()
+                    if "sha256:"+sha!=asset["digest"]: raise ValueError("SHA256 mismatch")
+                with zipfile.ZipFile(path) as z:
+                    pl=next(n for n in z.namelist() if re.fullmatch(r"Payload/[^/]+\.app/Info\.plist",n))
+                    if z.getinfo(pl).file_size>4*1024*1024: raise ValueError("Info.plist too large")
+                    d=plistlib.loads(z.read(pl))
+                    bundle=str(d["CFBundleIdentifier"])
+                    version=str(d["CFBundleShortVersionString"])
+                    build=str(d.get("CFBundleVersion",version))
+                    row=next((r for r in catalog if r["bundleIdentifier"]==bundle and r["size"]==asset["size"]),{})
+                    current=entries.get(bundle,{})
+                    name=row.get("name") or d.get("CFBundleDisplayName") or d.get("CFBundleName") or bundle
+                    name=str(name)
+                    icon=best_icon(z,pl[:-10],d,row.get("iconFile"))
+                slug=row.get("slug") or re.sub(r"[^a-z0-9]+","-",bundle.lower()).strip("-")[:64]+"-"+hashlib.sha256(bundle.encode()).hexdigest()[:8]
+                iconurl=current.get("iconURL") or manifest["iconURL"]
+                if icon is not None:
+                    filename=slug+".png"
+                    icon.save(ROOT/"icons"/filename,optimize=True)
+                    iconurl=RAW+"icons/"+filename
+                    print("Icon:",name,icon.size)
+                else:
+                    print("No original icon found; using existing/source icon:",name)
+                date=asset["created_at"][:10]
+                osmin=str(d.get("MinimumOSVersion","10.0"))
+                desc=name+" — "+version
+                latest=dict(version=version,buildVersion=build,date=date,localizedDescription=desc,downloadURL=url,size=asset["size"],minOSVersion=osmin)
+                versions=[latest]+[v for v in current.get("versions",[]) if v.get("downloadURL")!=url and (v.get("version"),str(v.get("buildVersion","")))!=(version,build)]
+                current.update(dict(name=name,bundleIdentifier=bundle,developerName=current.get("developerName","Unknown"),localizedDescription=desc,iconURL=iconurl,version=version,versionDate=date,versionDescription=desc,downloadURL=url,size=asset["size"],minOSVersion=osmin,versions=versions))
+                entries[bundle]=current
+                state[aid]=digest
+                print("Ready:",name,version)
+            except Exception as e:
+                errors.append(asset["name"]+": "+str(e))
+                print("Failed:",errors[-1])
+            finally:
+                path.unlink(missing_ok=True)
     manifest["apps"]=list(entries.values())
     manifest_path.write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n")
+    state_path.write_text(json.dumps(state,indent=2,sort_keys=True)+"\n")
+    if errors:
+        print("::error::Some assets were not indexed. Check the job log.")
+        raise SystemExit(1)
+
 if __name__=="__main__": main()
