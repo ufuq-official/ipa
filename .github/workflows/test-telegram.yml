@@ -1,0 +1,33 @@
+name: Test Telegram Manager
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'integrations/**'
+      - 'START-UFUQ-TELEGRAM.cmd'
+      - '.github/workflows/test-telegram.yml'
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    strategy:
+      matrix:
+        python: ['3.12','3.14']
+    env:
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install -r integrations/requirements-telegram.txt
+      - run: python -m py_compile integrations/telegram_intake.py
+      - run: python -m unittest discover -s integrations -p 'test_*.py'
+      - name: Parse Windows setup PowerShell
+        shell: powershell
+        run: |
+          $tokens=$null
+          $errors=$null
+          [void][System.Management.Automation.Language.Parser]::ParseFile((Join-Path $pwd 'integrations/Telegram-API-Setup.ps1'),[ref]$tokens,[ref]$errors)
+          if ($errors.Count -gt 0) { $errors; exit 1 }

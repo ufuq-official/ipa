@@ -8,8 +8,55 @@ CHANNEL="ofuq_ipa"
 HOME=pathlib.Path(os.environ["LOCALAPPDATA"])/"UfuqIPA"/"Telegram"
 HOME.mkdir(parents=True,exist_ok=True)
 
+VERSION="1.3"
+
 def gh(*args):
     return subprocess.check_output(["gh",*args],text=True,encoding="utf-8")
+
+def read_json(path):
+    # PowerShell 5.1 commonly writes a UTF-8 BOM.
+    raw=path.read_bytes()
+    return json.loads(raw.decode("utf-16" if raw.startswith((b"\xff\xfe",b"\xfe\xff")) else "utf-8-sig"))
+
+def validate_credentials(cfg):
+    if not isinstance(cfg,dict):
+        raise ValueError("Settings must be a JSON object.")
+    api_id=str(cfg.get("api_id","")).strip()
+    api_hash=str(cfg.get("api_hash","")).strip()
+    if not re.fullmatch(r"[0-9]+",api_id) or not 0<int(api_id)<2**31:
+        raise ValueError("API ID must be a positive integer.")
+    if not re.fullmatch(r"[0-9a-fA-F]{32}",api_hash):
+        raise ValueError("API hash must contain exactly 32 hexadecimal characters.")
+    return {"api_id":int(api_id),"api_hash":api_hash}
+
+def load_credentials(path, ask=None):
+    if path.exists():
+        try:
+            return validate_credentials(read_json(path))
+        except (ValueError,TypeError,UnicodeError):
+            print("Saved API settings are invalid. Enter them in the setup window again.",flush=True)
+    if ask is None: ask=ask_credentials
+    cfg=ask()
+    if cfg is None: return None
+    cfg=validate_credentials(cfg)
+    save(path,cfg)
+    return cfg
+
+def is_approved(group):
+    return (not any(getattr(q,"noforwards",False) for q in group)
+            and any(re.search(r"(?<!\w)#publish\b",q.raw_text or "",re.I) for q in group))
+
+def check_github():
+    if not shutil.which("gh"):
+        raise RuntimeError("GitHub CLI not found. Install GitHub CLI, then reopen this program.")
+    check=subprocess.run(["gh","auth","status","--hostname","github.com"],capture_output=True)
+    if check.returncode!=0:
+        print("GitHub login required. Follow the official browser authorization.",flush=True)
+        subprocess.run(["gh","auth","login","--hostname","github.com","--web","--git-protocol","https"],check=True)
+    if json.loads(gh("api",f"repos/{REPO}"))["permissions"]["push"] is not True:
+        raise RuntimeError("GitHub account has no write access to "+REPO)
+    print("[OK] GitHub repository access",flush=True)
+
 
 def save(path,data):
     temp=path.with_suffix(".tmp")
@@ -47,26 +94,35 @@ def ask_credentials():
     return cfg
 
 async def main():
-    if not shutil.which("gh"): raise RuntimeError("Install GitHub CLI and run gh auth login first.")
-    if json.loads(gh("api",f"repos/{REPO}"))["permissions"]["push"] is not True:
-        raise RuntimeError("GitHub account has no write access")
-    cfgpath=HOME/"credentials.json"
-    if cfgpath.exists():
-        cfg=json.loads(cfgpath.read_text(encoding="utf-8"))
-    else:
-        cfg=ask_credentials()
-        if cfg is None: return
-        save(cfgpath,cfg)
+    print(f"Ufuq Telegram Manager v{VERSION}",flush=True)
+    print("[1/4] Checking GitHub...",flush=True)
+    check_github()
+    print("[2/4] Checking saved Telegram API settings...",flush=True)
+    cfg=load_credentials(HOME/"credentials.json")
+    if cfg is None:
+        print("Setup cancelled. No files were published.",flush=True)
+        return
+    print("[OK] API settings loaded. No need to enter them again.",flush=True)
     print("Only your own @ofuq_ipa channel is enabled. Mark authorized IPA posts with #publish.")
     print("The marker authorizes public redistribution of the file AND any associated artwork.")
-    if input("Confirm this policy (type YES): ").strip()!="YES": return
+    while True:
+        answer=input("Confirm this policy (type YES or NO): ").strip().upper()
+        if answer=="YES": break
+        if answer=="NO":
+            print("Cancelled. No files were published.",flush=True)
+            return
+        print("Please enter YES or NO using the English keyboard.",flush=True)
     statepath=HOME/"processed.json"
-    state=json.loads(statepath.read_text(encoding="utf-8")) if statepath.exists() else {}
+    state=read_json(statepath) if statepath.exists() else {}
+    print("[3/4] Connecting to Telegram. If needed, enter your phone and login code here, not in ChatGPT.",flush=True)
     async with TelegramClient(str(HOME/"account"),cfg["api_id"],cfg["api_hash"]) as client:
+        print("[OK] Telegram login completed.",flush=True)
+        print("[4/4] Checking your channel @"+CHANNEL,flush=True)
         channel=await client.get_entity(CHANNEL)
         if not getattr(channel,"creator",False) and not getattr(channel,"admin_rights",None):
             raise RuntimeError("Sign in as an administrator of @ofuq_ipa.")
         if getattr(channel,"noforwards",False): raise RuntimeError("Protected channel: intake disabled.")
+        print("[OK] Authorized intake channel connected. Scanning for #publish posts.",flush=True)
         while True:
             release=json.loads(gh("api",f"repos/{REPO}/releases/tags/{TAG}"))
             if release["draft"]: raise RuntimeError("Target release is a draft")
@@ -79,8 +135,7 @@ async def main():
                 key=str(m.id)
                 if key in state or not is_ipa(m) or getattr(m,"noforwards",False): continue
                 group=[q for q in messages if m.grouped_id and q.grouped_id==m.grouped_id] or [m]
-                if any(getattr(q,"noforwards",False) for q in group): continue
-                if not any(re.search(r"(?<!\w)#publish\b",q.raw_text or "",re.I) for q in group): continue
+                if not is_approved(group): continue
                 if m.file.size is None or not 0<m.file.size<2*1024**3:
                     print("Skipped: unsupported size",m.id);continue
                 try:
@@ -130,5 +185,30 @@ async def main():
             await asyncio.sleep(300)
 
 if __name__=="__main__":
-    try: asyncio.run(main())
-    except KeyboardInterrupt: print("Stopped.")
+    # A single local worker prevents competing SQLite sessions and duplicate uploads.
+    import msvcrt
+    import sys
+    with (HOME/"worker.lock").open("a+b") as lock:
+        lock.seek(0,2)
+        if lock.tell()==0:
+            lock.write(b"0")
+            lock.flush()
+        lock.seek(0)
+        try:
+            msvcrt.locking(lock.fileno(),msvcrt.LK_NBLCK,1)
+        except OSError:
+            print("Another Ufuq Telegram Manager window is already running. Close it first.",flush=True)
+            sys.exit(1)
+        try:
+            asyncio.run(main())
+        except (KeyboardInterrupt,EOFError):
+            print("Stopped.",flush=True)
+        except Exception as e:
+            # Avoid displaying credentials or full exception payloads from remote APIs.
+            print("FAILED:",type(e).__name__,flush=True)
+            if isinstance(e,RuntimeError): print(str(e),flush=True)
+            print("Check the last numbered stage above. No need to reinstall Python.",flush=True)
+            sys.exit(1)
+        finally:
+            lock.seek(0)
+            msvcrt.locking(lock.fileno(),msvcrt.LK_UNLCK,1)
