@@ -32,12 +32,13 @@ jobs:
         continue-on-error: true
         run: |
           python -m py_compile scripts/sync_catalog.py
+          python -m unittest discover -s scripts -p 'test_*.py'
           python scripts/sync_catalog.py
       - name: Commit updated catalog and original-resolution icons
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add repo.json icons/ published-assets.json
+          git add repo.json icons/ published-assets.json review-queue.json
           if ! git diff --cached --quiet; then
             git commit -m "Sync published IPA assets and app icons"
             git push origin main
