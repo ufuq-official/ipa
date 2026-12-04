@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "enabled": false,
+  "mode": "approved_intake",
+  "channels": [
+    {
+      "username": "ipa23ios",
+      "enabled": false,
+      "redistributionPermission": "unverified"
+    },
+    {
+      "username": "kamohacks",
+      "enabled": false,
+      "redistributionPermission": "unverified"
+    },
+    {
+      "username": "ipastrong",
+      "enabled": false,
+      "redistributionPermission": "unverified"
+    },
+    {
+      "username": "ofuq_ipa",
+      "enabled": false,
+      "redistributionPermission": "unverified"
+    }
+  ],
+  "rules": {
+    "allowProtectedContent": false,
+    "requireRedistributionPermission": true,
+    "compareBundleId": true,
+    "compareVersionAndBuild": true,
+    "queueAmbiguousVariants": true,
+    "preferApprovedPostArtwork": true,
+    "retainOriginalImageResolution": true
+  }
+}
