@@ -32,7 +32,7 @@ function Select-IPA {
 }
 try {
     $Host.UI.RawUI.WindowTitle = 'Ufuq IPA Uploader'
-    Write-Host 'Ufuq IPA Uploader | ufuq-official/ipa' -ForegroundColor Cyan
+    Write-Host 'Ufuq IPA Uploader v1.1 | ufuq-official/ipa' -ForegroundColor Cyan
     if (-not $Files) { $Files = @(Select-IPA) }
     if (-not $Files) { Write-Host 'No files selected.'; exit 0 }
     $confirm = [System.Windows.Forms.MessageBox]::Show("These IPA files will be published publicly on GitHub. Continue only if you are authorized to distribute every selected file.","Confirm publication",'YesNo','Warning')
@@ -55,12 +55,15 @@ try {
         Write-Host 'Sign in using the official GitHub browser page.' -ForegroundColor Yellow
         Run-Gh auth login --hostname github.com --web --git-protocol https
     }
-    $permission = Run-Gh api "repos/$Repo" --jq '.permissions.push'
-    if ($permission -ne 'true') { throw "This GitHub account cannot publish to $Repo. Switch to your authorized account using gh auth switch." }
-    $release = (Run-Gh release view $Tag --repo $Repo --json isDraft,assets | Out-String) | ConvertFrom-Json
-    if ($release.isDraft) { throw 'The target release is a draft.' }
+    # Fetch JSON using single endpoint arguments; avoid PowerShell comma splitting.
+    Write-Host 'Checking repository access...' -ForegroundColor Cyan
+    $repoInfo = (Run-Gh api "repos/$Repo" | Out-String) | ConvertFrom-Json
+    if ($repoInfo.permissions.push -ne $true) { throw "This GitHub account cannot publish to $Repo. Switch to your authorized account using gh auth switch." }
+    Write-Host 'Reading release information...' -ForegroundColor Cyan
+    $release = (Run-Gh api "repos/$Repo/releases/tags/$Tag" | Out-String) | ConvertFrom-Json
+    if ($release.draft) { throw 'The target release is a draft.' }
     $existingNames = @($release.assets | ForEach-Object { $_.name })
-    $digestLines = @(Run-Gh api --paginate "repos/$Repo/releases/tags/$Tag" --jq '.assets[].digest // empty')
+    $digestLines = @($release.assets | ForEach-Object { $_.digest } | Where-Object { $_ })
     $temp = Join-Path ([System.IO.Path]::GetTempPath()) ("ufuq-ipa-"+[guid]::NewGuid().ToString('N'))
     New-Item -ItemType Directory -Path $temp | Out-Null
     $ok=0; $failed=0
