@@ -131,9 +131,15 @@ async def main():
             await scan_channel(client,pool,state,statepath)
         except RotateProxy as e:
             print(str(e),flush=True)
+            if client is not None:
+                await client.disconnect()
+                client=None
             if pool.previous is None: await asyncio.sleep(20)
-        except (OSError,asyncio.TimeoutError) as e:
+        except (OSError,asyncio.TimeoutError):
             pool.failed()
+            if client is not None:
+                await client.disconnect()
+                client=None
             print("Connection interrupted. Trying another route in 20 seconds.",flush=True)
             await asyncio.sleep(20)
         finally:
@@ -198,6 +204,8 @@ async def scan_channel(client,pool,state,statepath):
                     state[key]={"asset":name,"bundle":bundle,"version":version,"sync_pending":True}
                     save(statepath,state)
                     print("Published asset:",bundle,version,flush=True)
+            except (OSError,asyncio.TimeoutError):
+                raise
             except Exception as e:
                 print("Failed message",m.id,type(e).__name__,flush=True)
         if changed or any(v.get("sync_pending") for v in state.values()):
