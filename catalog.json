@@ -1,0 +1,156 @@
+[
+  {
+    "slug": "bawa",
+    "name": "Bawa",
+    "file": "Bawa_1.4.6.ipa",
+    "bundleIdentifier": "ali.Bawa",
+    "version": "1.4.6",
+    "buildVersion": "3",
+    "minOSVersion": "26.1",
+    "size": 5445685,
+    "iconFile": "AppIcon76x76@2x~ipad.png"
+  },
+  {
+    "slug": "buz-xo-tv",
+    "name": "Buz XO TV",
+    "file": "Buz XO TV ⚽️_ NoAds.ipa",
+    "bundleIdentifier": "com.buztv.playerxo",
+    "version": "1.2.11",
+    "buildVersion": "16",
+    "minOSVersion": "10.0",
+    "size": 17394542,
+    "iconFile": "AppIcon76x76@2x~ipad.png"
+  },
+  {
+    "slug": "buz-pro",
+    "name": "Buz Pro",
+    "file": "Buz_Pro-1.0.13.ipa",
+    "bundleIdentifier": "com.player.buzpro",
+    "version": "1.0.13",
+    "buildVersion": "9",
+    "minOSVersion": "15.0",
+    "size": 20817774,
+    "iconFile": "AppIcon76x76@2x~ipad.png"
+  },
+  {
+    "slug": "cinema-box",
+    "name": "Cinema Box",
+    "file": "Cinema Box New_4.6.8.ipa",
+    "bundleIdentifier": "co.albox.cinema",
+    "version": "4.6.8",
+    "buildVersion": "31",
+    "minOSVersion": "10.0",
+    "size": 28315562,
+    "iconFile": "AppIcon76x76@2x~ipad.png"
+  },
+  {
+    "slug": "cinemana",
+    "name": "Cinemana",
+    "file": "Cinemana_5.0.0.ipa",
+    "bundleIdentifier": "com.shabakaty.cinemanaa",
+    "version": "5.0.0",
+    "buildVersion": "8",
+    "minOSVersion": "10.0",
+    "size": 51455888,
+    "iconFile": "AppIcon60x60@3x.png"
+  },
+  {
+    "slug": "gta-v-arabic",
+    "name": "GTA V عربي",
+    "file": "GTA-V-Arabic-1.2.ipa",
+    "bundleIdentifier": "com.macport.gtav",
+    "version": "1.0",
+    "buildVersion": "1",
+    "minOSVersion": "10.0",
+    "size": 206016648,
+    "iconFile": "icon.png"
+  },
+  {
+    "slug": "hitv-pro",
+    "name": "HITV PRO",
+    "file": "HITV PRO.ipa",
+    "bundleIdentifier": "com.cinee.trend1",
+    "version": "1.1.2",
+    "buildVersion": "12",
+    "minOSVersion": "10.0",
+    "size": 20618799,
+    "iconFile": "icon.png"
+  },
+  {
+    "slug": "hitv",
+    "name": "HiTV",
+    "file": "Hitv_1.2.2.ipa",
+    "bundleIdentifier": "com.hitv.com",
+    "version": "1.1.2",
+    "buildVersion": "12",
+    "minOSVersion": "10.0",
+    "size": 26107233,
+    "iconFile": "icon.png"
+  },
+  {
+    "slug": "teledark",
+    "name": "Teledark",
+    "file": "Teledark_13.ipa",
+    "bundleIdentifier": "app.teledark",
+    "version": "13.0",
+    "buildVersion": "1",
+    "minOSVersion": "15.0",
+    "size": 87995375,
+    "iconFile": "BlackIcon@3x.png"
+  },
+  {
+    "slug": "wgold",
+    "name": "WGold",
+    "file": "WGold_4.3.ipa",
+    "bundleIdentifier": "net.whatsapp.WhatsApp",
+    "version": "26.46.74",
+    "buildVersion": "1123376913",
+    "minOSVersion": "15.1",
+    "size": 186902429,
+    "iconFile": "icon.png"
+  },
+  {
+    "slug": "yacine-tv",
+    "name": "Yacine TV",
+    "file": "Yacine_TV.ipa",
+    "bundleIdentifier": "com.yazan.player",
+    "version": "1.0.1",
+    "buildVersion": "2",
+    "minOSVersion": "12.0",
+    "size": 26461892,
+    "iconFile": "AppIcon76x76@2x~ipad.png"
+  },
+  {
+    "slug": "yool-tv",
+    "name": "Yool TV",
+    "file": "Yool Tv @Wh65m.ipa",
+    "bundleIdentifier": "com.yooltv.yoolTv",
+    "version": "1.2.0",
+    "buildVersion": "3",
+    "minOSVersion": "15.0",
+    "size": 14375252,
+    "iconFile": "AppIcon76x76@2x~ipad.png"
+  },
+  {
+    "slug": "buz-live",
+    "name": "Buz Live",
+    "file": "_Buz Live_v1.1-AppAssassin.ipa",
+    "bundleIdentifier": "com.buzlive.app",
+    "version": "1.0.2",
+    "buildVersion": "2",
+    "minOSVersion": "18.0",
+    "size": 18536214,
+    "iconFile": "AppIcon76x76@2x~ipad.png"
+  },
+  {
+    "slug": "ofuqgram",
+    "name": "ofuqgram",
+    "file": "ofuqgram.ipa",
+    "bundleIdentifier": "com.burbn.ofuqgram",
+    "version": "457.0.0",
+    "buildVersion": "1120547232",
+    "minOSVersion": "16.0",
+    "size": 413161930,
+    "iconFile": "custom_app_icon.png"
+  }
+]

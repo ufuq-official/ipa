@@ -1,0 +1,3 @@
+# Ufuq IPA – catalog sync
+
+The live repo.json contains published apps only. catalog.json lists the fourteen inspected packages, including pending apps. Upload only IPA files you have permission to redistribute to the existing `initial` release, using the original filename or the corresponding slug + `.ipa`. Run **Sync IPA catalog** in Actions after upload if it does not start automatically. The workflow reads Info.plist and the selected original icon without executing app code. It uses asset upload dates as catalog dates. Developer names remain unverified. Client compatibility has not been tested.
