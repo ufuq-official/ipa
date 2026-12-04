@@ -99,6 +99,414 @@
           "minOSVersion": "10.0"
         }
       ]
+    },
+    {
+      "name": "TikTok",
+      "bundleIdentifier": "com.zhiliaoapp.musically5",
+      "developerName": "Unknown",
+      "localizedDescription": "TikTok — 47.6.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-zhiliaoapp-musically5-80acbbff.png",
+      "version": "47.6.0",
+      "versionDate": "2026-12-04",
+      "versionDescription": "TikTok — 47.6.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-2caa9b71b9311c1d05d7c9a65cd5040e0bac604e8bef6db0310391c65260095c.ipa",
+      "size": 490901519,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "47.6.0",
+          "buildVersion": "476038",
+          "date": "2026-12-04",
+          "localizedDescription": "TikTok — 47.6.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-2caa9b71b9311c1d05d7c9a65cd5040e0bac604e8bef6db0310391c65260095c.ipa",
+          "size": 490901519,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "OXIDE",
+      "bundleIdentifier": "com.catsbit.oxidesurvivalisland",
+      "developerName": "Unknown",
+      "localizedDescription": "OXIDE — 1.15.1163",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-catsbit-oxidesurvivalisland-23087871.png",
+      "version": "1.15.1163",
+      "versionDate": "2026-12-04",
+      "versionDescription": "OXIDE — 1.15.1163",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-903fdac50763811902503c2be7c0c0bb8412f185b6d9fc8fce648847adc65d27.ipa",
+      "size": 899583657,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.15.1163",
+          "buildVersion": "1163",
+          "date": "2026-12-04",
+          "localizedDescription": "OXIDE — 1.15.1163",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-903fdac50763811902503c2be7c0c0bb8412f185b6d9fc8fce648847adc65d27.ipa",
+          "size": 899583657,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Among Us ",
+      "bundleIdentifier": "com.innersloth.amongus",
+      "developerName": "Unknown",
+      "localizedDescription": "Among Us  — 2026.9.29",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-innersloth-amongus-d67825ad.png",
+      "version": "2026.9.29",
+      "versionDate": "2026-12-04",
+      "versionDescription": "Among Us  — 2026.9.29",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-bfb40ede1c9a7b61ea5fe2b7c41682194b724e312175afaf245f01d319799a83.ipa",
+      "size": 770374197,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2026.9.29",
+          "buildVersion": "3",
+          "date": "2026-12-04",
+          "localizedDescription": "Among Us  — 2026.9.29",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-bfb40ede1c9a7b61ea5fe2b7c41682194b724e312175afaf245f01d319799a83.ipa",
+          "size": 770374197,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Novagram",
+      "bundleIdentifier": "uz.fenixuz.app",
+      "developerName": "Unknown",
+      "localizedDescription": "Novagram — 13.2.1",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/uz-fenixuz-app-770f1a78.png",
+      "version": "13.2.1",
+      "versionDate": "2026-12-04",
+      "versionDescription": "Novagram — 13.2.1",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-d3169ea21228a27b73cd24edba803e1f360eabba0bfadcb541173acb5089d805.ipa",
+      "size": 106704110,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "13.2.1",
+          "buildVersion": "91",
+          "date": "2026-12-04",
+          "localizedDescription": "Novagram — 13.2.1",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-d3169ea21228a27b73cd24edba803e1f360eabba0bfadcb541173acb5089d805.ipa",
+          "size": 106704110,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "خدای جنگ زنجیر های الیمپوس",
+      "bundleIdentifier": "com.MSSSH.GOWCHAINS",
+      "developerName": "Unknown",
+      "localizedDescription": "خدای جنگ زنجیر های الیمپوس — 1",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-msssh-gowchains-3457f835.png",
+      "version": "1",
+      "versionDate": "2026-12-04",
+      "versionDescription": "خدای جنگ زنجیر های الیمپوس — 1",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-37b5e2b986fff91fce8b48035f8dd9594856a03485fbe771d348339d49d692f6.ipa",
+      "size": 238858099,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1",
+          "buildVersion": "1",
+          "date": "2026-12-04",
+          "localizedDescription": "خدای جنگ زنجیر های الیمپوس — 1",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-37b5e2b986fff91fce8b48035f8dd9594856a03485fbe771d348339d49d692f6.ipa",
+          "size": 238858099,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
+      "name": "خدای جنگ روح اسپارتا ",
+      "bundleIdentifier": "com.MSSSH.GOWSPARTA",
+      "developerName": "Unknown",
+      "localizedDescription": "خدای جنگ روح اسپارتا  — 1",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-msssh-gowsparta-187f0542.png",
+      "version": "1",
+      "versionDate": "2026-12-04",
+      "versionDescription": "خدای جنگ روح اسپارتا  — 1",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-9d13de78d70ce15336ddbddc3bae216bb752f4558db9041b968b6fc75d5aa102.ipa",
+      "size": 584415996,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1",
+          "buildVersion": "1",
+          "date": "2026-12-04",
+          "localizedDescription": "خدای جنگ روح اسپارتا  — 1",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-9d13de78d70ce15336ddbddc3bae216bb752f4558db9041b968b6fc75d5aa102.ipa",
+          "size": 584415996,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
+      "name": "Maraya",
+      "bundleIdentifier": "com.Semicolon.Maraya",
+      "developerName": "Unknown",
+      "localizedDescription": "Maraya — 12.3",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-semicolon-maraya-24baa188.png",
+      "version": "12.3",
+      "versionDate": "2026-12-04",
+      "versionDescription": "Maraya — 12.3",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-7455fa36673ec39766321a986a4aef24e9a0f5c8a552c61ab5052b9ba4238072.ipa",
+      "size": 25683210,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "12.3",
+          "buildVersion": "1",
+          "date": "2026-12-04",
+          "localizedDescription": "Maraya — 12.3",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-7455fa36673ec39766321a986a4aef24e9a0f5c8a552c61ab5052b9ba4238072.ipa",
+          "size": 25683210,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Bawa",
+      "bundleIdentifier": "ali.Bawa",
+      "developerName": "Unknown",
+      "localizedDescription": "Bawa — 1.4.6",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/bawa.png",
+      "version": "1.4.6",
+      "versionDate": "2026-12-04",
+      "versionDescription": "Bawa — 1.4.6",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-a0052e5e92128f2eb641534802f0f320b1fd14253e02133552db20d64faa61fb.ipa",
+      "size": 5445685,
+      "minOSVersion": "26.1",
+      "versions": [
+        {
+          "version": "1.4.6",
+          "buildVersion": "3",
+          "date": "2026-12-04",
+          "localizedDescription": "Bawa — 1.4.6",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-a0052e5e92128f2eb641534802f0f320b1fd14253e02133552db20d64faa61fb.ipa",
+          "size": 5445685,
+          "minOSVersion": "26.1"
+        }
+      ]
+    },
+    {
+      "name": "HiTV",
+      "bundleIdentifier": "com.hitv.com",
+      "developerName": "Unknown",
+      "localizedDescription": "HiTV — 1.1.2",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/hitv.png",
+      "version": "1.1.2",
+      "versionDate": "2026-12-04",
+      "versionDescription": "HiTV — 1.1.2",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-a70f7ccfd39120c4728b368cfde9a49cf18b8033e53746beb72933d5acc5570d.ipa",
+      "size": 26107233,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.1.2",
+          "buildVersion": "12",
+          "date": "2026-12-04",
+          "localizedDescription": "HiTV — 1.1.2",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-a70f7ccfd39120c4728b368cfde9a49cf18b8033e53746beb72933d5acc5570d.ipa",
+          "size": 26107233,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "HITV PRO",
+      "bundleIdentifier": "com.cinee.trend1",
+      "developerName": "Unknown",
+      "localizedDescription": "HITV PRO — 1.1.2",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/hitv-pro.png",
+      "version": "1.1.2",
+      "versionDate": "2026-12-04",
+      "versionDescription": "HITV PRO — 1.1.2",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-1a12f953ba669674c3dd51e066e210f7887a061456af3d9e530e32ef6c7a8c4c.ipa",
+      "size": 20618799,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.1.2",
+          "buildVersion": "12",
+          "date": "2026-12-04",
+          "localizedDescription": "HITV PRO — 1.1.2",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-1a12f953ba669674c3dd51e066e210f7887a061456af3d9e530e32ef6c7a8c4c.ipa",
+          "size": 20618799,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Buz XO TV",
+      "bundleIdentifier": "com.buztv.playerxo",
+      "developerName": "Unknown",
+      "localizedDescription": "Buz XO TV — 1.2.11",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/buz-xo-tv.png",
+      "version": "1.2.11",
+      "versionDate": "2026-12-04",
+      "versionDescription": "Buz XO TV — 1.2.11",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-3b921d2dcaf8ee2f895ff4eea03671777b965c66baf901df376663f4bd29d909.ipa",
+      "size": 17394542,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.2.11",
+          "buildVersion": "16",
+          "date": "2026-12-04",
+          "localizedDescription": "Buz XO TV — 1.2.11",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-3b921d2dcaf8ee2f895ff4eea03671777b965c66baf901df376663f4bd29d909.ipa",
+          "size": 17394542,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Buz Live",
+      "bundleIdentifier": "com.buzlive.app",
+      "developerName": "Unknown",
+      "localizedDescription": "Buz Live — 1.0.2",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/buz-live.png",
+      "version": "1.0.2",
+      "versionDate": "2026-12-04",
+      "versionDescription": "Buz Live — 1.0.2",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-4d075013ce035b4af4718f5190d78176b473a871244b5795b859628fcb13182b.ipa",
+      "size": 18536214,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "2",
+          "date": "2026-12-04",
+          "localizedDescription": "Buz Live — 1.0.2",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-4d075013ce035b4af4718f5190d78176b473a871244b5795b859628fcb13182b.ipa",
+          "size": 18536214,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "Yool TV",
+      "bundleIdentifier": "com.yooltv.yoolTv",
+      "developerName": "Unknown",
+      "localizedDescription": "Yool TV — 1.2.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/yool-tv.png",
+      "version": "1.2.0",
+      "versionDate": "2026-12-04",
+      "versionDescription": "Yool TV — 1.2.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-b153e6f848a81fc64608801e8e0694abbb914a5d1482cc10f4d82ccf2640d692.ipa",
+      "size": 14375252,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "3",
+          "date": "2026-12-04",
+          "localizedDescription": "Yool TV — 1.2.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-b153e6f848a81fc64608801e8e0694abbb914a5d1482cc10f4d82ccf2640d692.ipa",
+          "size": 14375252,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Buz Pro",
+      "bundleIdentifier": "com.player.buzpro",
+      "developerName": "Unknown",
+      "localizedDescription": "Buz Pro — 1.0.13",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/buz-pro.png",
+      "version": "1.0.13",
+      "versionDate": "2026-12-04",
+      "versionDescription": "Buz Pro — 1.0.13",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-1767c63e0dde75da4fe975af5d5907016ad44cf31178416d3dfb17cb9a1ee59d.ipa",
+      "size": 20817774,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.0.13",
+          "buildVersion": "9",
+          "date": "2026-12-04",
+          "localizedDescription": "Buz Pro — 1.0.13",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-1767c63e0dde75da4fe975af5d5907016ad44cf31178416d3dfb17cb9a1ee59d.ipa",
+          "size": 20817774,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Yacine TV",
+      "bundleIdentifier": "com.yazan.player",
+      "developerName": "Unknown",
+      "localizedDescription": "Yacine TV — 1.0.1",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/yacine-tv.png",
+      "version": "1.0.1",
+      "versionDate": "2026-12-04",
+      "versionDescription": "Yacine TV — 1.0.1",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-e5dd89251464a43ee2f27b655aed81c82c693f16732cb4e8a74d17555ac41215.ipa",
+      "size": 26461892,
+      "minOSVersion": "12.0",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "2",
+          "date": "2026-12-04",
+          "localizedDescription": "Yacine TV — 1.0.1",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-e5dd89251464a43ee2f27b655aed81c82c693f16732cb4e8a74d17555ac41215.ipa",
+          "size": 26461892,
+          "minOSVersion": "12.0"
+        }
+      ]
+    },
+    {
+      "name": "Teledark",
+      "bundleIdentifier": "app.teledark",
+      "developerName": "Unknown",
+      "localizedDescription": "Teledark — 13.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/teledark.png",
+      "version": "13.0",
+      "versionDate": "2026-12-04",
+      "versionDescription": "Teledark — 13.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-79d85029c140accc3488218e66274a4a97f126143d740d4d6a178bc16973844e.ipa",
+      "size": 87995375,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "13.0",
+          "buildVersion": "1",
+          "date": "2026-12-04",
+          "localizedDescription": "Teledark — 13.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-79d85029c140accc3488218e66274a4a97f126143d740d4d6a178bc16973844e.ipa",
+          "size": 87995375,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "WGold",
+      "bundleIdentifier": "net.whatsapp.WhatsApp",
+      "developerName": "Unknown",
+      "localizedDescription": "WGold — 26.46.74",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/wgold.png",
+      "version": "26.46.74",
+      "versionDate": "2026-12-04",
+      "versionDescription": "WGold — 26.46.74",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-60f260f57392ce4fc0fa6a9a1bc8cbc2f96b596b43b0f2051d7faf8eef139743.ipa",
+      "size": 186902429,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "26.46.74",
+          "buildVersion": "1123376913",
+          "date": "2026-12-04",
+          "localizedDescription": "WGold — 26.46.74",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-60f260f57392ce4fc0fa6a9a1bc8cbc2f96b596b43b0f2051d7faf8eef139743.ipa",
+          "size": 186902429,
+          "minOSVersion": "15.1"
+        }
+      ]
     }
   ],
   "news": []
