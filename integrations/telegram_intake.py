@@ -29,6 +29,23 @@ def inspect(path):
         d=plistlib.loads(z.read(p))
         return d["CFBundleIdentifier"],d["CFBundleShortVersionString"]
 
+def ask_credentials():
+    # Windows Forms works even when the Python installation omits Tk.
+    # Capture the result locally without printing or passing credentials as arguments.
+    dialog=pathlib.Path(__file__).resolve().with_name("Telegram-API-Setup.ps1")
+    p=subprocess.run(["powershell.exe","-NoProfile","-STA","-ExecutionPolicy","RemoteSigned","-File",str(dialog)],capture_output=True,text=True,encoding="utf-8")
+    if p.returncode==2:
+        return None
+    if p.returncode!=0:
+        raise RuntimeError("API setup window could not open. If the downloaded script is blocked, review it and use Properties > Unblock.")
+    try:
+        cfg=json.loads(p.stdout)
+        if not isinstance(cfg["api_id"],int) or cfg["api_id"]<=0 or not re.fullmatch(r"[0-9a-fA-F]{32}",cfg["api_hash"]):
+            raise ValueError()
+    except (ValueError,KeyError,TypeError):
+        raise RuntimeError("Invalid API setup result.") from None
+    return cfg
+
 async def main():
     if not shutil.which("gh"): raise RuntimeError("Install GitHub CLI and run gh auth login first.")
     if json.loads(gh("api",f"repos/{REPO}"))["permissions"]["push"] is not True:
@@ -37,16 +54,8 @@ async def main():
     if cfgpath.exists():
         cfg=json.loads(cfgpath.read_text(encoding="utf-8"))
     else:
-        while True:
-            api_id=input("Telegram API ID: ").strip()
-            if re.fullmatch(r"[0-9]+",api_id) and int(api_id)>0: break
-            print("Enter the numeric API ID only.")
-        while True:
-            print("Copy only the 32-character API hash from my.telegram.org. Input is hidden.")
-            api_hash=getpass.getpass("Telegram API hash (hidden): ").strip()
-            if re.fullmatch(r"[0-9a-fA-F]{32}",api_hash): break
-            print(f"Invalid hash format (received {len(api_hash)} characters; expected 32 hexadecimal characters). Try again. Ctrl+C to stop.")
-        cfg={"api_id":int(api_id),"api_hash":api_hash}
+        cfg=ask_credentials()
+        if cfg is None: return
         save(cfgpath,cfg)
     print("Only your own @ofuq_ipa channel is enabled. Mark authorized IPA posts with #publish.")
     print("The marker authorizes public redistribution of the file AND any associated artwork.")
