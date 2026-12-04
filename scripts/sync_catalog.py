@@ -95,6 +95,7 @@ def main():
     if release["draft"]: raise RuntimeError("Release is a draft")
     assets=json.loads(gh("api","--paginate","--slurp",f"repos/{REPO}/releases/{release['id']}/assets?per_page=100"))
     assets=sorted((a for page in assets for a in page if a["state"]=="uploaded" and a["name"].lower().endswith(".ipa")),key=lambda a:(a["created_at"],a["id"]))
+    artwork_assets={a["name"]:a for page in json.loads(gh("api","--paginate","--slurp",f"repos/{REPO}/releases/{release['id']}/assets?per_page=100")) for a in page if a["state"]=="uploaded" and a["name"].endswith(".artwork.png") and a["size"]<=25*1024*1024}
     catalog=json.loads((ROOT/"catalog.json").read_text())
     manifest_path=ROOT/"repo.json"
     state_path=ROOT/"published-assets.json"
@@ -179,6 +180,28 @@ def main():
                 print("Failed:",errors[-1])
             finally:
                 path.unlink(missing_ok=True)
+    # Artwork is keyed to the exact active release asset, never just its display name.
+    from urllib.parse import unquote
+    import io
+    for app in entries.values():
+        name=unquote(app.get("downloadURL","").rsplit("/",1)[-1])
+        side=name[:-4]+".artwork.png" if name.endswith(".ipa") else ""
+        art=artwork_assets.get(side)
+        if not art: continue
+        key="artwork:"+str(art["id"])
+        digest=art.get("digest") or str(art["size"])
+        if state.get(key)==digest: continue
+        try:
+            raw=subprocess.check_output(["gh","api",f"repos/{REPO}/releases/assets/{art['id']}","-H","Accept: application/octet-stream"])
+            im=Image.open(io.BytesIO(raw)).convert("RGBA")
+            w,h=im.size
+            if min(w,h)<128 or max(w,h)>4096 or max(w,h)/min(w,h)>1.2: raise ValueError("invalid artwork dimensions")
+            filename="art-"+hashlib.sha256(app["bundleIdentifier"].encode()).hexdigest()[:20]+".png"
+            im.save(ROOT/"icons"/filename,optimize=True)
+            app["iconURL"]=RAW+"icons/"+filename
+            state[key]=digest
+        except Exception as e:
+            errors.append(side+": "+str(e))
     # Editorial overrides survive re-indexing and apply to already published apps.
     override_path=ROOT/"app-overrides.json"
     overrides=json.loads(override_path.read_text()) if override_path.exists() else {}
