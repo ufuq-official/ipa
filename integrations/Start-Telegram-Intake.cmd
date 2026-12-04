@@ -1,8 +1,8 @@
 @echo off
 setlocal
 cd /d "%~dp0"
-title Ufuq Telegram Manager v1.3
-echo Ufuq Telegram Manager v1.3 - Starting
+title Ufuq Telegram Manager v1.4
+echo Ufuq Telegram Manager v1.4 - Starting
 set "PYTHONUTF8=1"
 set "PYTHONUNBUFFERED=1"
 set "VENV=%LOCALAPPDATA%\UfuqIPA\Telegram\venv"

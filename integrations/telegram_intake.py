@@ -8,7 +8,8 @@ CHANNEL="ofuq_ipa"
 HOME=pathlib.Path(os.environ["LOCALAPPDATA"])/"UfuqIPA"/"Telegram"
 HOME.mkdir(parents=True,exist_ok=True)
 
-VERSION="1.3"
+VERSION="1.4"
+from proxy_manager import ProxyPool, RotateProxy, local_routes
 
 def gh(*args):
     return subprocess.check_output(["gh",*args],text=True,encoding="utf-8")
@@ -115,74 +116,97 @@ async def main():
     statepath=HOME/"processed.json"
     state=read_json(statepath) if statepath.exists() else {}
     print("[3/4] Connecting to Telegram. If needed, enter your phone and login code here, not in ChatGPT.",flush=True)
-    async with TelegramClient(str(HOME/"account"),cfg["api_id"],cfg["api_hash"]) as client:
-        print("[OK] Telegram login completed.",flush=True)
-        print("[4/4] Checking your channel @"+CHANNEL,flush=True)
-        channel=await client.get_entity(CHANNEL)
-        if not getattr(channel,"creator",False) and not getattr(channel,"admin_rights",None):
-            raise RuntimeError("Sign in as an administrator of @ofuq_ipa.")
-        if getattr(channel,"noforwards",False): raise RuntimeError("Protected channel: intake disabled.")
-        print("[OK] Authorized intake channel connected. Scanning for #publish posts.",flush=True)
-        while True:
-            release=json.loads(gh("api",f"repos/{REPO}/releases/tags/{TAG}"))
-            if release["draft"]: raise RuntimeError("Target release is a draft")
-            pages=json.loads(gh("api","--paginate","--slurp",f"repos/{REPO}/releases/{release['id']}/assets?per_page=100"))
-            assets={a["name"]:a for page in pages for a in page if a["state"]=="uploaded"}
-            digests={a.get("digest"):a["name"] for a in assets.values() if a.get("digest")}
-            changed=False
-            messages=[m async for m in client.iter_messages(channel,limit=200)]
-            for m in reversed(messages):
-                key=str(m.id)
-                if key in state or not is_ipa(m) or getattr(m,"noforwards",False): continue
-                group=[q for q in messages if m.grouped_id and q.grouped_id==m.grouped_id] or [m]
-                if not is_approved(group): continue
-                if m.file.size is None or not 0<m.file.size<2*1024**3:
-                    print("Skipped: unsupported size",m.id);continue
-                try:
-                    with tempfile.TemporaryDirectory(dir=HOME) as td:
-                        folder=pathlib.Path(td); path=folder/"download.ipa"
-                        print("Downloading:",m.file.name,flush=True)
-                        result=await client.download_media(m,file=str(path))
-                        if not result or path.stat().st_size!=m.file.size: raise ValueError("Incomplete download")
-                        bundle,version=inspect(path)
-                        with path.open("rb") as f: digest=hashlib.file_digest(f,"sha256").hexdigest()
-                        name=digests.get("sha256:"+digest) or ("ufuq-"+digest+".ipa")
-                        if name not in assets:
-                            target=folder/name;path.rename(target)
-                            gh("release","upload",TAG,str(target),"--repo",REPO)
-                            assets[name]={};digests["sha256:"+digest]=name;changed=True
-                        # Associate artwork only when the album identifies a single IPA.
-                        photos=[q for q in group if is_image(q) and (q.photo or (q.file.size or 0)<=25*1024*1024)]
-                        if len([q for q in group if is_ipa(q)])==1 and photos:
-                            best=None
-                            for q in photos:
-                                try:
-                                    raw=await client.download_media(q,file=bytes)
-                                    if not raw or len(raw)>25*1024*1024: continue
-                                    from io import BytesIO
-                                    im=ImageOps.exif_transpose(Image.open(BytesIO(raw)))
-                                    w,h=im.size
-                                    if min(w,h)<128 or max(w,h)>4096 or max(w,h)/min(w,h)>1.2: continue
-                                    if best is None or min(im.size)>min(best.size): best=im.convert("RGBA")
-                                except Exception: continue
-                            if best is not None:
-                                side=name[:-4]+".artwork.png"
-                                if side not in assets:
-                                    best.save(folder/side,optimize=True)
-                                    gh("release","upload",TAG,str(folder/side),"--repo",REPO)
-                                    assets[side]={};changed=True
-                        state[key]={"asset":name,"bundle":bundle,"version":version,"sync_pending":True}
-                        save(statepath,state)
-                        print("Published asset:",bundle,version,flush=True)
-                except Exception as e:
-                    print("Failed message",m.id,type(e).__name__,flush=True)
-            if changed or any(v.get("sync_pending") for v in state.values()):
-                gh("workflow","run","sync-catalog.yml","--ref","main","--repo",REPO)
-                for v in state.values():v["sync_pending"]=False
-                save(statepath,state)
-                print("Source synchronization requested. Check GitHub Actions.")
-            print("Scan complete. Next scan in five minutes. Ctrl+C to stop.",flush=True)
-            await asyncio.sleep(300)
+    print("Connection mode: P = local MTProto list; V = trusted VPN / direct.",flush=True)
+    while True:
+        mode=input("Choose P or V [P]: ").strip().upper() or "P"
+        if mode in ("P","V"): break
+    routes=local_routes(HOME) if mode=="P" else [None]
+    pool=ProxyPool(routes,cfg,str(HOME/"account"))
+    while True:
+        client=None
+        try:
+            client=await pool.connect()
+            # Authentication happens only after a real Telegram RPC succeeds.
+            await client.start()
+            await scan_channel(client,pool,state,statepath)
+        except RotateProxy as e:
+            print(str(e),flush=True)
+            if pool.previous is None: await asyncio.sleep(20)
+        except (OSError,asyncio.TimeoutError) as e:
+            pool.failed()
+            print("Connection interrupted. Trying another route in 20 seconds.",flush=True)
+            await asyncio.sleep(20)
+        finally:
+            if client is not None: await client.disconnect()
+
+async def scan_channel(client,pool,state,statepath):
+    print("[OK] Telegram login completed.",flush=True)
+    print("[4/4] Checking your channel @"+CHANNEL,flush=True)
+    channel=await client.get_entity(CHANNEL)
+    if not getattr(channel,"creator",False) and not getattr(channel,"admin_rights",None):
+        raise RuntimeError("Sign in as an administrator of @ofuq_ipa.")
+    if getattr(channel,"noforwards",False): raise RuntimeError("Protected channel: intake disabled.")
+    print("[OK] Authorized intake channel connected. Scanning for #publish posts.",flush=True)
+    while True:
+        release=json.loads(gh("api",f"repos/{REPO}/releases/tags/{TAG}"))
+        if release["draft"]: raise RuntimeError("Target release is a draft")
+        pages=json.loads(gh("api","--paginate","--slurp",f"repos/{REPO}/releases/{release['id']}/assets?per_page=100"))
+        assets={a["name"]:a for page in pages for a in page if a["state"]=="uploaded"}
+        digests={a.get("digest"):a["name"] for a in assets.values() if a.get("digest")}
+        changed=False
+        messages=await asyncio.wait_for(client.get_messages(channel,limit=200),45)
+        for m in reversed(messages):
+            key=str(m.id)
+            if key in state or not is_ipa(m) or getattr(m,"noforwards",False): continue
+            group=[q for q in messages if m.grouped_id and q.grouped_id==m.grouped_id] or [m]
+            if not is_approved(group): continue
+            if m.file.size is None or not 0<m.file.size<2*1024**3:
+                print("Skipped: unsupported size",m.id);continue
+            try:
+                with tempfile.TemporaryDirectory(dir=HOME) as td:
+                    folder=pathlib.Path(td); path=folder/"download.ipa"
+                    print("Downloading:",m.file.name,flush=True)
+                    result=await client.download_media(m,file=str(path))
+                    if not result or path.stat().st_size!=m.file.size: raise ValueError("Incomplete download")
+                    bundle,version=inspect(path)
+                    with path.open("rb") as f: digest=hashlib.file_digest(f,"sha256").hexdigest()
+                    name=digests.get("sha256:"+digest) or ("ufuq-"+digest+".ipa")
+                    if name not in assets:
+                        target=folder/name;path.rename(target)
+                        gh("release","upload",TAG,str(target),"--repo",REPO)
+                        assets[name]={};digests["sha256:"+digest]=name;changed=True
+                    # Associate artwork only when the album identifies a single IPA.
+                    photos=[q for q in group if is_image(q) and (q.photo or (q.file.size or 0)<=25*1024*1024)]
+                    if len([q for q in group if is_ipa(q)])==1 and photos:
+                        best=None
+                        for q in photos:
+                            try:
+                                raw=await client.download_media(q,file=bytes)
+                                if not raw or len(raw)>25*1024*1024: continue
+                                from io import BytesIO
+                                im=ImageOps.exif_transpose(Image.open(BytesIO(raw)))
+                                w,h=im.size
+                                if min(w,h)<128 or max(w,h)>4096 or max(w,h)/min(w,h)>1.2: continue
+                                if best is None or min(im.size)>min(best.size): best=im.convert("RGBA")
+                            except Exception: continue
+                        if best is not None:
+                            side=name[:-4]+".artwork.png"
+                            if side not in assets:
+                                best.save(folder/side,optimize=True)
+                                gh("release","upload",TAG,str(folder/side),"--repo",REPO)
+                                assets[side]={};changed=True
+                    state[key]={"asset":name,"bundle":bundle,"version":version,"sync_pending":True}
+                    save(statepath,state)
+                    print("Published asset:",bundle,version,flush=True)
+            except Exception as e:
+                print("Failed message",m.id,type(e).__name__,flush=True)
+        if changed or any(v.get("sync_pending") for v in state.values()):
+            gh("workflow","run","sync-catalog.yml","--ref","main","--repo",REPO)
+            for v in state.values():v["sync_pending"]=False
+            save(statepath,state)
+            print("Source synchronization requested. Check GitHub Actions.")
+        print("Scan complete. Next scan in five minutes. Ctrl+C to stop.",flush=True)
+        await pool.idle(client,300)
 
 if __name__=="__main__":
     # A single local worker prevents competing SQLite sessions and duplicate uploads.
