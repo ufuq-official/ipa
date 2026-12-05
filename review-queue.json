@@ -1,1 +1,13 @@
-{}
+{
+  "836501202": {
+    "assetName": "ufuq-49459e6414c80335617ff43778addd98b1f0371d94bd9521234f0c08ea3b4c0a.ipa",
+    "buildVersion": "1",
+    "bundleIdentifier": "com.cer.buzz",
+    "currentName": "Cee",
+    "currentVersion": "1.0",
+    "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-49459e6414c80335617ff43778addd98b1f0371d94bd9521234f0c08ea3b4c0a.ipa",
+    "name": "Cee",
+    "reason": "different asset with same version/build",
+    "version": "1.0"
+  }
+}

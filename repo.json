@@ -97,6 +97,24 @@
           "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/cinemana.ipa",
           "size": 51455888,
           "minOSVersion": "10.0"
+        },
+        {
+          "version": "4.1.0",
+          "buildVersion": "10",
+          "date": "2026-12-05",
+          "localizedDescription": "Cinemana — 4.1.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-88f8d1f59d213afd21e2a39078846ca52f27e5a0246813d8c638bbaea6d01065.ipa",
+          "size": 28405727,
+          "minOSVersion": "10.0"
+        },
+        {
+          "version": "3.4.2",
+          "buildVersion": "1",
+          "date": "2026-12-05",
+          "localizedDescription": "Cinemana — 3.4.2",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-bab55e6c5e53f616ef0e601a5eab1e693b51079a08d498f2436fd7d8d07aeb72.ipa",
+          "size": 39670858,
+          "minOSVersion": "9.0"
         }
       ]
     },
@@ -505,6 +523,270 @@
           "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-60f260f57392ce4fc0fa6a9a1bc8cbc2f96b596b43b0f2051d7faf8eef139743.ipa",
           "size": 186902429,
           "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
+      "name": "Cee",
+      "bundleIdentifier": "com.cer.buzz",
+      "developerName": "Unknown",
+      "localizedDescription": "Cee — 1.0",
+      "iconURL": "https://avatars.githubusercontent.com/u/253528472?v=4",
+      "version": "1.0",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Cee — 1.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-b9358ee8a075f5da59b9ad455feb6c2042ed55e587013a64e281dd9eaa8a3292.ipa",
+      "size": 3500249,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-05",
+          "localizedDescription": "Cee — 1.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-b9358ee8a075f5da59b9ad455feb6c2042ed55e587013a64e281dd9eaa8a3292.ipa",
+          "size": 3500249,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Clnemana X",
+      "bundleIdentifier": "com.foox.cinemanaa.x",
+      "developerName": "Unknown",
+      "localizedDescription": "Clnemana X — 4.1.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-foox-cinemanaa-x-87a16b9c.png",
+      "version": "4.1.0",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Clnemana X — 4.1.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-9cfda1452a6d6d707052584dc325d2a8f6f1f65cfa88fe44e94426e275572bbe.ipa",
+      "size": 133442376,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "4.1.0",
+          "buildVersion": "8",
+          "date": "2026-12-05",
+          "localizedDescription": "Clnemana X — 4.1.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-9cfda1452a6d6d707052584dc325d2a8f6f1f65cfa88fe44e94426e275572bbe.ipa",
+          "size": 133442376,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Vodu",
+      "bundleIdentifier": "com.esite.iq.vodu",
+      "developerName": "Unknown",
+      "localizedDescription": "Vodu — 7.0.9",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-esite-iq-vodu-373f2375.png",
+      "version": "7.0.9",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Vodu — 7.0.9",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-2c1cb1c778aec85c00a14fbec8fcc490c98fd435050708b8fd2324aa5ab69214.ipa",
+      "size": 40928096,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "7.0.9",
+          "buildVersion": "3",
+          "date": "2026-12-05",
+          "localizedDescription": "Vodu — 7.0.9",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-2c1cb1c778aec85c00a14fbec8fcc490c98fd435050708b8fd2324aa5ab69214.ipa",
+          "size": 40928096,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "RESIDENT EVIL 7 biohazard",
+      "bundleIdentifier": "jp.co.capcom.RE7US",
+      "developerName": "Unknown",
+      "localizedDescription": "RESIDENT EVIL 7 biohazard — 1.0.4",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/jp-co-capcom-re7us-baa7f40a.png",
+      "version": "1.0.4",
+      "versionDate": "2026-12-05",
+      "versionDescription": "RESIDENT EVIL 7 biohazard — 1.0.4",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-af792fb51ef8b40a5fc26083bef9f493d05d90f3bef7aadaef1bbbd24f1a994e.ipa",
+      "size": 1064129878,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "buildVersion": "25030100.00",
+          "date": "2026-12-05",
+          "localizedDescription": "RESIDENT EVIL 7 biohazard — 1.0.4",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-af792fb51ef8b40a5fc26083bef9f493d05d90f3bef7aadaef1bbbd24f1a994e.ipa",
+          "size": 1064129878,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Resident Evil 2",
+      "bundleIdentifier": "jp.co.capcom.RE2US",
+      "developerName": "Unknown",
+      "localizedDescription": "Resident Evil 2 — 1.0.2",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/jp-co-capcom-re2us-ead56947.png",
+      "version": "1.0.2",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Resident Evil 2 — 1.0.2",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-b35dd83e37c2736bedfd3733c1ef5ec2a9c00460d4a169c4e1cce3d1a08170d6.ipa",
+      "size": 598475881,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "25022100.0",
+          "date": "2026-12-05",
+          "localizedDescription": "Resident Evil 2 — 1.0.2",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-b35dd83e37c2736bedfd3733c1ef5ec2a9c00460d4a169c4e1cce3d1a08170d6.ipa",
+          "size": 598475881,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Resident Evil 3",
+      "bundleIdentifier": "jp.co.capcom.RE3US",
+      "developerName": "Unknown",
+      "localizedDescription": "Resident Evil 3 — 1.0.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/jp-co-capcom-re3us-42df14a6.png",
+      "version": "1.0.0",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Resident Evil 3 — 1.0.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-b5b68a728b3e5e4aeaa9d5498ab2af493059541385ad82adc5f67682261a418d.ipa",
+      "size": 545771864,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "25021300.0",
+          "date": "2026-12-05",
+          "localizedDescription": "Resident Evil 3 — 1.0.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-b5b68a728b3e5e4aeaa9d5498ab2af493059541385ad82adc5f67682261a418d.ipa",
+          "size": 545771864,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Resident Evil 4",
+      "bundleIdentifier": "jp.co.capcom.RE4US",
+      "developerName": "Unknown",
+      "localizedDescription": "Resident Evil 4 — 1.0.5",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/jp-co-capcom-re4us-9752e2e7.png",
+      "version": "1.0.5",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Resident Evil 4 — 1.0.5",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-1b17aad516cb12805eee105e8d2e1417d5315d853e5b2ddcefc183825cf7ec35.ipa",
+      "size": 481450558,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.0.5",
+          "buildVersion": "25022700.17.0",
+          "date": "2026-12-05",
+          "localizedDescription": "Resident Evil 4 — 1.0.5",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-1b17aad516cb12805eee105e8d2e1417d5315d853e5b2ddcefc183825cf7ec35.ipa",
+          "size": 481450558,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Resident Evil Village",
+      "bundleIdentifier": "jp.co.capcom.VillageUSios",
+      "developerName": "Unknown",
+      "localizedDescription": "Resident Evil Village — 1.1.2",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/jp-co-capcom-villageusios-f03de706.png",
+      "version": "1.1.2",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Resident Evil Village — 1.1.2",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-735d624e46543e4f264027913faaec700bf8f4d17c251e79159e8419844ec715.ipa",
+      "size": 1180505300,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.1.2",
+          "buildVersion": "23101900.17.0",
+          "date": "2026-12-05",
+          "localizedDescription": "Resident Evil Village — 1.1.2",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-735d624e46543e4f264027913faaec700bf8f4d17c251e79159e8419844ec715.ipa",
+          "size": 1180505300,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Truecaller",
+      "bundleIdentifier": "com.truesoftware.TrueCallerOther",
+      "developerName": "Unknown",
+      "localizedDescription": "Truecaller — 26.19.5",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-truesoftware-truecallerother-3b64939e.png",
+      "version": "26.19.5",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Truecaller — 26.19.5",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-46fa6fcd03c81d02e80618c22503f7608d840260b5347855bf7b9bb4039e8cf0.ipa",
+      "size": 90497912,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "26.19.5",
+          "buildVersion": "26.19.5",
+          "date": "2026-12-05",
+          "localizedDescription": "Truecaller — 26.19.5",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-46fa6fcd03c81d02e80618c22503f7608d840260b5347855bf7b9bb4039e8cf0.ipa",
+          "size": 90497912,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Urban Heat_GeniusHack",
+      "bundleIdentifier": "gg.oneupgames.ggclient",
+      "developerName": "Unknown",
+      "localizedDescription": "Urban Heat_GeniusHack — 5.80.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/gg-oneupgames-ggclient-7862bd40.png",
+      "version": "5.80.0",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Urban Heat_GeniusHack — 5.80.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-9e9dfbdd666a5ab097a30957bfbf5ba2b021b3c394e027e3ee549e695ce5d745.ipa",
+      "size": 745407192,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "5.80.0",
+          "buildVersion": "29197",
+          "date": "2026-12-05",
+          "localizedDescription": "Urban Heat_GeniusHack — 5.80.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-9e9dfbdd666a5ab097a30957bfbf5ba2b021b3c394e027e3ee549e695ce5d745.ipa",
+          "size": 745407192,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Locket",
+      "bundleIdentifier": "com.locket.Locket",
+      "developerName": "Unknown",
+      "localizedDescription": "Locket — 2.64.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-locket-locket-0c4c573c.png",
+      "version": "2.64.0",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Locket — 2.64.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-ad6e28b985a72e0a54aeb9d2694eadfba09f4424c210aaae9703b73b8b5b08a2.ipa",
+      "size": 101543080,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.64.0",
+          "buildVersion": "2006",
+          "date": "2026-12-05",
+          "localizedDescription": "Locket — 2.64.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-ad6e28b985a72e0a54aeb9d2694eadfba09f4424c210aaae9703b73b8b5b08a2.ipa",
+          "size": 101543080,
+          "minOSVersion": "15.0"
         }
       ]
     }
