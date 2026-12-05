@@ -789,6 +789,222 @@
           "minOSVersion": "15.0"
         }
       ]
+    },
+    {
+      "name": "SoundCloud",
+      "bundleIdentifier": "com.soundcloud.TouchApp",
+      "developerName": "Unknown",
+      "localizedDescription": "SoundCloud — 8.77.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-soundcloud-touchapp-f78330d8.png",
+      "version": "8.77.0",
+      "versionDate": "2026-12-05",
+      "versionDescription": "SoundCloud — 8.77.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-42da92b55c3922f0d33b556ca51130211aa89c0196999ca5fd40d01094afdc76.ipa",
+      "size": 122119880,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "8.77.0",
+          "buildVersion": "1261190",
+          "date": "2026-12-05",
+          "localizedDescription": "SoundCloud — 8.77.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-42da92b55c3922f0d33b556ca51130211aa89c0196999ca5fd40d01094afdc76.ipa",
+          "size": 122119880,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "iLovePDF",
+      "bundleIdentifier": "com.ilovepdf.www",
+      "developerName": "Unknown",
+      "localizedDescription": "iLovePDF — 4.1.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-ilovepdf-www-ef80b20d.png",
+      "version": "4.1.0",
+      "versionDate": "2026-12-05",
+      "versionDescription": "iLovePDF — 4.1.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-ef712d88df87e876d516dcd2b74c75e39665e575975500a3a4d4b8ae76804c57.ipa",
+      "size": 149105483,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "4.1.0",
+          "buildVersion": "12",
+          "date": "2026-12-05",
+          "localizedDescription": "iLovePDF — 4.1.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-ef712d88df87e876d516dcd2b74c75e39665e575975500a3a4d4b8ae76804c57.ipa",
+          "size": 149105483,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "Duolingo",
+      "bundleIdentifier": "com.duolingo.DuolingoMobile",
+      "developerName": "Unknown",
+      "localizedDescription": "Duolingo — 7.140.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-duolingo-duolingomobile-18192c5f.png",
+      "version": "7.140.0",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Duolingo — 7.140.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-10f2ed9d6ff4262329eca9ade3011063322290104c3e49fd6e14f93166160936.ipa",
+      "size": 212020828,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "7.140.0",
+          "buildVersion": "7.140.0.11",
+          "date": "2026-12-05",
+          "localizedDescription": "Duolingo — 7.140.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-10f2ed9d6ff4262329eca9ade3011063322290104c3e49fd6e14f93166160936.ipa",
+          "size": 212020828,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "PDF Expert",
+      "bundleIdentifier": "com.readdle.PDFExpert5",
+      "developerName": "Unknown",
+      "localizedDescription": "PDF Expert — 7.26",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-readdle-pdfexpert5-7d67aa5b.png",
+      "version": "7.26",
+      "versionDate": "2026-12-05",
+      "versionDescription": "PDF Expert — 7.26",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-7f55e33bba5fe5b014262b9351502e855ccb86ca61484a2de8ce274c990f8165.ipa",
+      "size": 183741659,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "7.26",
+          "buildVersion": "7.26.0.1327",
+          "date": "2026-12-05",
+          "localizedDescription": "PDF Expert — 7.26",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-7f55e33bba5fe5b014262b9351502e855ccb86ca61484a2de8ce274c990f8165.ipa",
+          "size": 183741659,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Procreate",
+      "bundleIdentifier": "au.com.savageinteractive.procreate",
+      "developerName": "Unknown",
+      "localizedDescription": "Procreate — 5.4.9",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/au-com-savageinteractive-procreate-cab32a4b.png",
+      "version": "5.4.9",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Procreate — 5.4.9",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-6539c4a17d44ad4d9facac3f8e131a100e50aaefe91102d6a8b54e863d7a3cd1.ipa",
+      "size": 1011183296,
+      "minOSVersion": "16.3",
+      "versions": [
+        {
+          "version": "5.4.9",
+          "buildVersion": "57074",
+          "date": "2026-12-05",
+          "localizedDescription": "Procreate — 5.4.9",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-6539c4a17d44ad4d9facac3f8e131a100e50aaefe91102d6a8b54e863d7a3cd1.ipa",
+          "size": 1011183296,
+          "minOSVersion": "16.3"
+        }
+      ]
+    },
+    {
+      "name": "Car Parking",
+      "bundleIdentifier": "com.aidana.cardriving.ios",
+      "developerName": "Unknown",
+      "localizedDescription": "Car Parking — 4.8.8",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-aidana-cardriving-ios-df38053d.png",
+      "version": "4.8.8",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Car Parking — 4.8.8",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-9444704142733e082ee9ba686fb2b02f993327a912081ec2a9e8c158da266f5a.ipa",
+      "size": 989883428,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "4.8.8",
+          "buildVersion": "109",
+          "date": "2026-12-05",
+          "localizedDescription": "Car Parking — 4.8.8",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-9444704142733e082ee9ba686fb2b02f993327a912081ec2a9e8c158da266f5a.ipa",
+          "size": 989883428,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Anime Cloud",
+      "bundleIdentifier": "com.animecloud.rm",
+      "developerName": "Unknown",
+      "localizedDescription": "Anime Cloud — 6.5",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-animecloud-rm-aae34788.png",
+      "version": "6.5",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Anime Cloud — 6.5",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-0333ece5a2d726cc41de2fa11fbd399ff92023e475386ff13cf329efc29d89ce.ipa",
+      "size": 7674462,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "6.5",
+          "buildVersion": "1",
+          "date": "2026-12-05",
+          "localizedDescription": "Anime Cloud — 6.5",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-0333ece5a2d726cc41de2fa11fbd399ff92023e475386ff13cf329efc29d89ce.ipa",
+          "size": 7674462,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Vodu Kira",
+      "bundleIdentifier": "com.vodu.ikiraplus",
+      "developerName": "Unknown",
+      "localizedDescription": "Vodu Kira — 2.1.2",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-vodu-ikiraplus-3af21674.png",
+      "version": "2.1.2",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Vodu Kira — 2.1.2",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-911844ec51c75e56bea12333bba9b08caac0fbd1bd68604c9dbcb66db4a8cf86.ipa",
+      "size": 42196847,
+      "minOSVersion": "16",
+      "versions": [
+        {
+          "version": "2.1.2",
+          "buildVersion": "1",
+          "date": "2026-12-05",
+          "localizedDescription": "Vodu Kira — 2.1.2",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-911844ec51c75e56bea12333bba9b08caac0fbd1bd68604c9dbcb66db4a8cf86.ipa",
+          "size": 42196847,
+          "minOSVersion": "16"
+        }
+      ]
+    },
+    {
+      "name": "8 Ball Pool",
+      "bundleIdentifier": "com.samurai.engine.ios",
+      "developerName": "Unknown",
+      "localizedDescription": "8 Ball Pool — 56.34.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-samurai-engine-ios-0393ec83.png",
+      "version": "56.34.0",
+      "versionDate": "2026-12-05",
+      "versionDescription": "8 Ball Pool — 56.34.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-de7c9f1a9e3892caccd49d60fb06b53f598de84ac21fa7f8a3fbb753d3968ad4.ipa",
+      "size": 157954788,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "56.34.0",
+          "buildVersion": "5354",
+          "date": "2026-12-05",
+          "localizedDescription": "8 Ball Pool — 56.34.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-de7c9f1a9e3892caccd49d60fb06b53f598de84ac21fa7f8a3fbb753d3968ad4.ipa",
+          "size": 157954788,
+          "minOSVersion": "15.0"
+        }
+      ]
     }
   ],
   "news": []
