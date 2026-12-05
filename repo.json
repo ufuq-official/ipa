@@ -1005,6 +1005,390 @@
           "minOSVersion": "15.0"
         }
       ]
+    },
+    {
+      "name": "Stickify",
+      "bundleIdentifier": "com.stickify.app",
+      "developerName": "Unknown",
+      "localizedDescription": "Stickify — 1.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-stickify-app-6a2b9a4c.png",
+      "version": "1.0",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Stickify — 1.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-6f167d3a22f458c6382d0fd41b12926e91b1cadfef36100cc8884624aad59369.ipa",
+      "size": 3366256,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-05",
+          "localizedDescription": "Stickify — 1.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-6f167d3a22f458c6382d0fd41b12926e91b1cadfef36100cc8884624aad59369.ipa",
+          "size": 3366256,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "NB v70.877",
+      "bundleIdentifier": "nt.nb.ios",
+      "developerName": "Unknown",
+      "localizedDescription": "NB v70.877 — 70.877",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/nt-nb-ios-60033984.png",
+      "version": "70.877",
+      "versionDate": "2026-12-05",
+      "versionDescription": "NB v70.877 — 70.877",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-0a968b54ad02224d877ffdd99b22f6de53dcdf23259cb11a95a6ab8808521fb8.ipa",
+      "size": 1327331501,
+      "minOSVersion": "15.5",
+      "versions": [
+        {
+          "version": "70.877",
+          "buildVersion": "70.877",
+          "date": "2026-12-05",
+          "localizedDescription": "NB v70.877 — 70.877",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-0a968b54ad02224d877ffdd99b22f6de53dcdf23259cb11a95a6ab8808521fb8.ipa",
+          "size": 1327331501,
+          "minOSVersion": "15.5"
+        }
+      ]
+    },
+    {
+      "name": "Spotify",
+      "bundleIdentifier": "com.spotify.client",
+      "developerName": "Unknown",
+      "localizedDescription": "Spotify — 9.1.90",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-spotify-client-7f294ec0.png",
+      "version": "9.1.90",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Spotify — 9.1.90",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-08adf785927eeb7750e00b7b9e81ddd9e148ee70a88f65999c3c5d31ea1a133b.ipa",
+      "size": 138754041,
+      "minOSVersion": "16.1",
+      "versions": [
+        {
+          "version": "9.1.90",
+          "buildVersion": "919002269",
+          "date": "2026-12-05",
+          "localizedDescription": "Spotify — 9.1.90",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-08adf785927eeb7750e00b7b9e81ddd9e148ee70a88f65999c3c5d31ea1a133b.ipa",
+          "size": 138754041,
+          "minOSVersion": "16.1"
+        }
+      ]
+    },
+    {
+      "name": "AirBeep",
+      "bundleIdentifier": "com.linkpass888.airbeep",
+      "developerName": "Unknown",
+      "localizedDescription": "AirBeep — 2.5.2",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-linkpass888-airbeep-97a0139d.png",
+      "version": "2.5.2",
+      "versionDate": "2026-12-05",
+      "versionDescription": "AirBeep — 2.5.2",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-c7eff1f8613535d4ac04caa40241add4c0acd59190a134d024788531ee97afe9.ipa",
+      "size": 5880046,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "2.5.2",
+          "buildVersion": "10",
+          "date": "2026-12-05",
+          "localizedDescription": "AirBeep — 2.5.2",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-c7eff1f8613535d4ac04caa40241add4c0acd59190a134d024788531ee97afe9.ipa",
+          "size": 5880046,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "MiniWatts",
+      "bundleIdentifier": "org.zhaohe.MiniWatts",
+      "developerName": "Unknown",
+      "localizedDescription": "MiniWatts — 1.6.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/org-zhaohe-miniwatts-c828cf18.png",
+      "version": "1.6.0",
+      "versionDate": "2026-12-05",
+      "versionDescription": "MiniWatts — 1.6.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-093f5af9b4294b985fb11ba0b45793853333a5f06792e3cbe2c2823d60c94506.ipa",
+      "size": 3332420,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.6.0",
+          "buildVersion": "21",
+          "date": "2026-12-05",
+          "localizedDescription": "MiniWatts — 1.6.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-093f5af9b4294b985fb11ba0b45793853333a5f06792e3cbe2c2823d60c94506.ipa",
+          "size": 3332420,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Shahiid Anime",
+      "bundleIdentifier": "ipasoon.iQ-anime",
+      "developerName": "Unknown",
+      "localizedDescription": "Shahiid Anime — 1.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/ipasoon-iq-anime-aea66e0d.png",
+      "version": "1.0",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Shahiid Anime — 1.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-525c902329337b6ea2989b20d20d64c0a25c1011d33a7671979cd3abaaea20db.ipa",
+      "size": 6687960,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-05",
+          "localizedDescription": "Shahiid Anime — 1.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-525c902329337b6ea2989b20d20d64c0a25c1011d33a7671979cd3abaaea20db.ipa",
+          "size": 6687960,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "iQSwift",
+      "bundleIdentifier": "app.swiftgram.ios",
+      "developerName": "Unknown",
+      "localizedDescription": "iQSwift — 12.9.2",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/app-swiftgram-ios-53bfe0c0.png",
+      "version": "12.9.2",
+      "versionDate": "2026-12-05",
+      "versionDescription": "iQSwift — 12.9.2",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-10c30ea4add2ea9d9d62297dacb15a22b2c4a9e24746a59458afde3b1e494453.ipa",
+      "size": 81726175,
+      "minOSVersion": "14.0",
+      "versions": [
+        {
+          "version": "12.9.2",
+          "buildVersion": "281",
+          "date": "2026-12-05",
+          "localizedDescription": "iQSwift — 12.9.2",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-10c30ea4add2ea9d9d62297dacb15a22b2c4a9e24746a59458afde3b1e494453.ipa",
+          "size": 81726175,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "iQTele",
+      "bundleIdentifier": "ph.telegra.Telegraph",
+      "developerName": "Unknown",
+      "localizedDescription": "iQTele — 12.9.2",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/ph-telegra-telegraph-1fc8f3f5.png",
+      "version": "12.9.2",
+      "versionDate": "2026-12-05",
+      "versionDescription": "iQTele — 12.9.2",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-3337dde79b21e35c7a5b12b2567473d675a0f4af20367cb6499ad4980608d2ec.ipa",
+      "size": 76223889,
+      "minOSVersion": "14.0",
+      "versions": [
+        {
+          "version": "12.9.2",
+          "buildVersion": "34474",
+          "date": "2026-12-05",
+          "localizedDescription": "iQTele — 12.9.2",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-3337dde79b21e35c7a5b12b2567473d675a0f4af20367cb6499ad4980608d2ec.ipa",
+          "size": 76223889,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "الصافرة",
+      "bundleIdentifier": "ipasoon.iraq",
+      "developerName": "Unknown",
+      "localizedDescription": "الصافرة — 1.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/ipasoon-iraq-7ebd5ec4.png",
+      "version": "1.0",
+      "versionDate": "2026-12-05",
+      "versionDescription": "الصافرة — 1.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-3e4ef5696deffcbbf9e25b87081068dc023f8ead6acfd43548452fd0e441be10.ipa",
+      "size": 7564551,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-05",
+          "localizedDescription": "الصافرة — 1.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-3e4ef5696deffcbbf9e25b87081068dc023f8ead6acfd43548452fd0e441be10.ipa",
+          "size": 7564551,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "iQTv",
+      "bundleIdentifier": "night.ntv1.iQTv",
+      "developerName": "Unknown",
+      "localizedDescription": "iQTv — 3",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/night-ntv1-iqtv-15aa2feb.png",
+      "version": "3",
+      "versionDate": "2026-12-05",
+      "versionDescription": "iQTv — 3",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-c446d13716223fd911da73f8c08fd59b552e69e67f490b006ea0baaba2e3c453.ipa",
+      "size": 21696233,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "3",
+          "buildVersion": "3",
+          "date": "2026-12-05",
+          "localizedDescription": "iQTv — 3",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-c446d13716223fd911da73f8c08fd59b552e69e67f490b006ea0baaba2e3c453.ipa",
+          "size": 21696233,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "iQTube",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "Unknown",
+      "localizedDescription": "iQTube — 21.34.3",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-google-ios-youtube-7522dda3.png",
+      "version": "21.34.3",
+      "versionDate": "2026-12-05",
+      "versionDescription": "iQTube — 21.34.3",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-9c377bd6d4a96691a1dddd8d90b32f99e3b63c3e1bdda0123e4250c5e8d65604.ipa",
+      "size": 143138040,
+      "minOSVersion": "14.0",
+      "versions": [
+        {
+          "version": "21.34.3",
+          "buildVersion": "21.34.3",
+          "date": "2026-12-05",
+          "localizedDescription": "iQTube — 21.34.3",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-9c377bd6d4a96691a1dddd8d90b32f99e3b63c3e1bdda0123e4250c5e8d65604.ipa",
+          "size": 143138040,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Relaxin",
+      "bundleIdentifier": "com.aapl.relaxin",
+      "developerName": "Unknown",
+      "localizedDescription": "Relaxin — 0.4.9",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-aapl-relaxin-be737d74.png",
+      "version": "0.4.9",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Relaxin — 0.4.9",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-4f2b3106ee1dd311bd568fe59711a79070df7c28b5ec1c5b85c2a00308667e70.ipa",
+      "size": 29463410,
+      "minOSVersion": "16.5",
+      "versions": [
+        {
+          "version": "0.4.9",
+          "buildVersion": "4",
+          "date": "2026-12-05",
+          "localizedDescription": "Relaxin — 0.4.9",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-4f2b3106ee1dd311bd568fe59711a79070df7c28b5ec1c5b85c2a00308667e70.ipa",
+          "size": 29463410,
+          "minOSVersion": "16.5"
+        }
+      ]
+    },
+    {
+      "name": "ARMSX2 iOS",
+      "bundleIdentifier": "com.armsx2.ios",
+      "developerName": "Unknown",
+      "localizedDescription": "ARMSX2 iOS — 2.5.2",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-armsx2-ios-49528c97.png",
+      "version": "2.5.2",
+      "versionDate": "2026-12-05",
+      "versionDescription": "ARMSX2 iOS — 2.5.2",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-0ee580a181560a4e266e19ad0c3eb9cac3ea5da79601f6cf727b1be1c33c63f4.ipa",
+      "size": 26425138,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "2.5.2",
+          "buildVersion": "252",
+          "date": "2026-12-05",
+          "localizedDescription": "ARMSX2 iOS — 2.5.2",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-0ee580a181560a4e266e19ad0c3eb9cac3ea5da79601f6cf727b1be1c33c63f4.ipa",
+          "size": 26425138,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Elite Auto Brasil ",
+      "bundleIdentifier": "com.SoltyGames.EliteAutoBrasil",
+      "developerName": "Unknown",
+      "localizedDescription": "Elite Auto Brasil  — 1.5",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-soltygames-eliteautobrasil-cd11adf9.png",
+      "version": "1.5",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Elite Auto Brasil  — 1.5",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-65f762e8271e037a0efcc70802ccb2323d038db443d43ada6de7ca2e183d0848.ipa",
+      "size": 692111471,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.5",
+          "buildVersion": "30",
+          "date": "2026-12-05",
+          "localizedDescription": "Elite Auto Brasil  — 1.5",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-65f762e8271e037a0efcc70802ccb2323d038db443d43ada6de7ca2e183d0848.ipa",
+          "size": 692111471,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Football 2027 ",
+      "bundleIdentifier": "com.football.soccer.league",
+      "developerName": "Unknown",
+      "localizedDescription": "Football 2027  — 0.2.25",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-football-soccer-league-b315ce07.png",
+      "version": "0.2.25",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Football 2027  — 0.2.25",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-1898c55402737ebedc618d525bcc02c3e9c088baeaeca3cfc3bb92834356f678.ipa",
+      "size": 507786597,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "0.2.25",
+          "buildVersion": "225",
+          "date": "2026-12-05",
+          "localizedDescription": "Football 2027  — 0.2.25",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-1898c55402737ebedc618d525bcc02c3e9c088baeaeca3cfc3bb92834356f678.ipa",
+          "size": 507786597,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Dead Impact ",
+      "bundleIdentifier": "games.synthez.zombie.survival.multiplayer",
+      "developerName": "Unknown",
+      "localizedDescription": "Dead Impact  — 0.2.300622",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/games-synthez-zombie-survival-multiplayer-f09c125a.png",
+      "version": "0.2.300622",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Dead Impact  — 0.2.300622",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-ce1eeb782cf4345ba1db1abe7d3c623515cd58102cfabbd3802a89377b6c8008.ipa",
+      "size": 743533762,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "0.2.300622",
+          "buildVersion": "300622",
+          "date": "2026-12-05",
+          "localizedDescription": "Dead Impact  — 0.2.300622",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-ce1eeb782cf4345ba1db1abe7d3c623515cd58102cfabbd3802a89377b6c8008.ipa",
+          "size": 743533762,
+          "minOSVersion": "10.0"
+        }
+      ]
     }
   ],
   "news": []

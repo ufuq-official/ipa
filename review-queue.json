@@ -9,5 +9,16 @@
     "name": "Cee",
     "reason": "different asset with same version/build",
     "version": "1.0"
+  },
+  "838073203": {
+    "assetName": "ufuq-e6d980456c30ac2c7e7e1555ec22dcdd9b76919e4b8a101fc59d43d73cd09ca2.ipa",
+    "buildVersion": "1",
+    "bundleIdentifier": "com.macport.gtav",
+    "currentName": "GTA V عربي",
+    "currentVersion": "1.0",
+    "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-e6d980456c30ac2c7e7e1555ec22dcdd9b76919e4b8a101fc59d43d73cd09ca2.ipa",
+    "name": "GTA VIP",
+    "reason": "different asset with same version/build",
+    "version": "1.0"
   }
 }
