@@ -1,0 +1,22 @@
+name: Validate Windows uploader
+on:
+  push:
+    paths:
+      - 'uploader/**'
+      - '.github/workflows/test-uploader.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  syntax:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - shell: powershell
+        run: |
+          $tokens=$null
+          $errors=$null
+          [void][System.Management.Automation.Language.Parser]::ParseFile((Join-Path $pwd 'uploader/Ufuq-IPA-Uploader.ps1'),[ref]$tokens,[ref]$errors)
+          if ($errors.Count) { $errors; exit 1 }
+          curl.exe --version
+          if ($LASTEXITCODE -ne 0) { exit 1 }

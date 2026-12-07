@@ -14,3 +14,6 @@ Source: https://raw.githubusercontent.com/ufuq-official/ipa/main/repo.json
 For unknown apps, the server reads actual Info.plist metadata, chooses the largest suitable standalone icon, and preserves original pixels. If no icon can be decoded, it uses the existing icon or source icon. Assets.car-only icons are not extracted by this version. One catalog app per bundle ID; newest uploaded version becomes current. Exact same version/build variants share one catalog version; earlier assets are not deleted. No IPA binary is executed, modified or re-signed. No malware/safety certification is provided. Only upload files you are allowed to publicly redistribute.
 
 The Windows launcher has not been end-to-end tested on the user's PC. If sync fails, inspect the Actions log and rerun the workflow after resolving the error.
+
+## v1.2
+Streams original IPA via Windows curl, avoiding temporary multi-GB copies and duplicate local hashing. Displays curl upload percentage, retries unverified uploads up to four attempts, checks server SHA-256 and size, skips verified duplicates across paginated assets, and continues after invalid archives. GitHub upload is not resumable; retries start from byte zero. Each file must be smaller than 2 GiB. Network speed is not guaranteed. Windows and live upload tests are still required. Only publish files you are authorized to distribute.
