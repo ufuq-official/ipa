@@ -1389,6 +1389,270 @@
           "minOSVersion": "10.0"
         }
       ]
+    },
+    {
+      "name": "Earn to Die 3",
+      "bundleIdentifier": "com.notdoppler.earntodie3",
+      "developerName": "Unknown",
+      "localizedDescription": "Earn to Die 3 — 1.0.5",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-notdoppler-earntodie3-88e6d08b.png",
+      "version": "1.0.5",
+      "versionDate": "2026-12-08",
+      "versionDescription": "Earn to Die 3 — 1.0.5",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-19eaf23427512d96081f0b438bfd923bb0cde5a243d647f01acfaa90afcf114c.ipa",
+      "size": 86347998,
+      "minOSVersion": "9.0",
+      "versions": [
+        {
+          "version": "1.0.5",
+          "buildVersion": "1.0.5",
+          "date": "2026-12-08",
+          "localizedDescription": "Earn to Die 3 — 1.0.5",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-19eaf23427512d96081f0b438bfd923bb0cde5a243d647f01acfaa90afcf114c.ipa",
+          "size": 86347998,
+          "minOSVersion": "9.0"
+        }
+      ]
+    },
+    {
+      "name": "DB LEGENDS",
+      "bundleIdentifier": "jp.co.bandainamcoent.BNEI0334",
+      "developerName": "Unknown",
+      "localizedDescription": "DB LEGENDS — 4.4.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/jp-co-bandainamcoent-bnei0334-4942dba0.png",
+      "version": "4.4.0",
+      "versionDate": "2026-12-08",
+      "versionDescription": "DB LEGENDS — 4.4.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-08e44d68020e9ca4fd3fea5d0e345575c7b43eb24e0ae6ddb85cb9dcd17b1b4a.ipa",
+      "size": 93015390,
+      "minOSVersion": "8.0",
+      "versions": [
+        {
+          "version": "4.4.0",
+          "buildVersion": "1282.0.110",
+          "date": "2026-12-08",
+          "localizedDescription": "DB LEGENDS — 4.4.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-08e44d68020e9ca4fd3fea5d0e345575c7b43eb24e0ae6ddb85cb9dcd17b1b4a.ipa",
+          "size": 93015390,
+          "minOSVersion": "8.0"
+        }
+      ]
+    },
+    {
+      "name": "MONOPOLY TYCOON ",
+      "bundleIdentifier": "com.nvizziocreations.mayfair",
+      "developerName": "Unknown",
+      "localizedDescription": "MONOPOLY TYCOON  — 1.2.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-nvizziocreations-mayfair-f0c9ebee.png",
+      "version": "1.2.0",
+      "versionDate": "2026-12-08",
+      "versionDescription": "MONOPOLY TYCOON  — 1.2.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-d810a7a0afee50f7cdc9179322d6c55e49d18db420ee6ab1400e05a0b8160337.ipa",
+      "size": 474319338,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "1.2.0.199915",
+          "date": "2026-12-08",
+          "localizedDescription": "MONOPOLY TYCOON  — 1.2.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-d810a7a0afee50f7cdc9179322d6c55e49d18db420ee6ab1400e05a0b8160337.ipa",
+          "size": 474319338,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "SoulKnight",
+      "bundleIdentifier": "com.ChillyRoom.DungeonShooter",
+      "developerName": "Unknown",
+      "localizedDescription": "SoulKnight — 4.1.6",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-chillyroom-dungeonshooter-0d12e51a.png",
+      "version": "4.1.6",
+      "versionDate": "2026-12-08",
+      "versionDescription": "SoulKnight — 4.1.6",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-471835b70726afd848533a88c2ba0ced12acf6c3c3d639d388ee090f2f890ddf.ipa",
+      "size": 198078737,
+      "minOSVersion": "11.0",
+      "versions": [
+        {
+          "version": "4.1.6",
+          "buildVersion": "576",
+          "date": "2026-12-08",
+          "localizedDescription": "SoulKnight — 4.1.6",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-471835b70726afd848533a88c2ba0ced12acf6c3c3d639d388ee090f2f890ddf.ipa",
+          "size": 198078737,
+          "minOSVersion": "11.0"
+        }
+      ]
+    },
+    {
+      "name": "Sniper Arena",
+      "bundleIdentifier": "team.gordeyev.sniperarena",
+      "developerName": "Unknown",
+      "localizedDescription": "Sniper Arena — 1.4.7",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/team-gordeyev-sniperarena-220678f2.png",
+      "version": "1.4.7",
+      "versionDate": "2026-12-08",
+      "versionDescription": "Sniper Arena — 1.4.7",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-b77efd92809f677e019619b9493953e81572423aafbcf2b3e2db4d803518ead1.ipa",
+      "size": 78017473,
+      "minOSVersion": "8.0",
+      "versions": [
+        {
+          "version": "1.4.7",
+          "buildVersion": "224",
+          "date": "2026-12-08",
+          "localizedDescription": "Sniper Arena — 1.4.7",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-b77efd92809f677e019619b9493953e81572423aafbcf2b3e2db4d803518ead1.ipa",
+          "size": 78017473,
+          "minOSVersion": "8.0"
+        }
+      ]
+    },
+    {
+      "name": "RealSteelBoxingChampions ",
+      "bundleIdentifier": "com.reliancegames.rschampions",
+      "developerName": "Unknown",
+      "localizedDescription": "RealSteelBoxingChampions  — 45.45.164",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-reliancegames-rschampions-9d14c4ab.png",
+      "version": "45.45.164",
+      "versionDate": "2026-12-08",
+      "versionDescription": "RealSteelBoxingChampions  — 45.45.164",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-24cf7f0d722fd4a2c599770d7a6d1d87df0f4353fff30b810c2131ee8640f759.ipa",
+      "size": 82626567,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "45.45.164",
+          "buildVersion": "45.45.164",
+          "date": "2026-12-08",
+          "localizedDescription": "RealSteelBoxingChampions  — 45.45.164",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-24cf7f0d722fd4a2c599770d7a6d1d87df0f4353fff30b810c2131ee8640f759.ipa",
+          "size": 82626567,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Fallout Shelter",
+      "bundleIdentifier": "com.bethsoft.falloutshelter",
+      "developerName": "Unknown",
+      "localizedDescription": "Fallout Shelter — 1.14.19",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-bethsoft-falloutshelter-107df3cf.png",
+      "version": "1.14.19",
+      "versionDate": "2026-12-08",
+      "versionDescription": "Fallout Shelter — 1.14.19",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-764e2758f9908cbd25e1d89f76aae00185b50bb0c5c136cd40e72ab53496e539.ipa",
+      "size": 300166092,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.14.19",
+          "buildVersion": "3067356",
+          "date": "2026-12-08",
+          "localizedDescription": "Fallout Shelter — 1.14.19",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-764e2758f9908cbd25e1d89f76aae00185b50bb0c5c136cd40e72ab53496e539.ipa",
+          "size": 300166092,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "قصة عشق",
+      "bundleIdentifier": "com.esheek.3isk",
+      "developerName": "Unknown",
+      "localizedDescription": "قصة عشق — 3.1.1",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-esheek-3isk-3f0721ed.png",
+      "version": "3.1.1",
+      "versionDate": "2026-12-08",
+      "versionDescription": "قصة عشق — 3.1.1",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-a297c42155d1f73e2f86549a4c480b05a9c4933e7ab1302d5e9a1f5d735142f9.ipa",
+      "size": 27922652,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.1.1",
+          "buildVersion": "3",
+          "date": "2026-12-08",
+          "localizedDescription": "قصة عشق — 3.1.1",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-a297c42155d1f73e2f86549a4c480b05a9c4933e7ab1302d5e9a1f5d735142f9.ipa",
+          "size": 27922652,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "CarX Drift Racing 2 ",
+      "bundleIdentifier": "com.carx-tech.carxdr2",
+      "developerName": "Unknown",
+      "localizedDescription": "CarX Drift Racing 2  — 1.20.2",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-carx-tech-carxdr2-f98fac3f.png",
+      "version": "1.20.2",
+      "versionDate": "2026-12-08",
+      "versionDescription": "CarX Drift Racing 2  — 1.20.2",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-e6b4901f1eee8054a18809f8914305608bd324e06ab162340b6125d5df24267c.ipa",
+      "size": 1996341731,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.20.2",
+          "buildVersion": "2",
+          "date": "2026-12-08",
+          "localizedDescription": "CarX Drift Racing 2  — 1.20.2",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-e6b4901f1eee8054a18809f8914305608bd324e06ab162340b6125d5df24267c.ipa",
+          "size": 1996341731,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "PvZ 2 ",
+      "bundleIdentifier": "com.popcap.ios.PvZ2",
+      "developerName": "Unknown",
+      "localizedDescription": "PvZ 2  — 686",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-popcap-ios-pvz2-4dcf655c.png",
+      "version": "686",
+      "versionDate": "2026-12-08",
+      "versionDescription": "PvZ 2  — 686",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-d43d0307e59f2c40d356b7b691eeea1e6629ee7c100ba59371e625d7cfef3391.ipa",
+      "size": 110475902,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "686",
+          "buildVersion": "9.7.2",
+          "date": "2026-12-08",
+          "localizedDescription": "PvZ 2  — 686",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-d43d0307e59f2c40d356b7b691eeea1e6629ee7c100ba59371e625d7cfef3391.ipa",
+          "size": 110475902,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Shadow Fight 3 ",
+      "bundleIdentifier": "com.nekki.shadowfight3",
+      "developerName": "Unknown",
+      "localizedDescription": "Shadow Fight 3  — 1.28.1",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-nekki-shadowfight3-5d28fda9.png",
+      "version": "1.28.1",
+      "versionDate": "2026-12-08",
+      "versionDescription": "Shadow Fight 3  — 1.28.1",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-903a15cacf95fe83efd36617ad5b58ac0ccf6fdd7fdc0fd69eb5e6b6d4c3a0b7.ipa",
+      "size": 118993597,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.28.1",
+          "buildVersion": "11218",
+          "date": "2026-12-08",
+          "localizedDescription": "Shadow Fight 3  — 1.28.1",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-903a15cacf95fe83efd36617ad5b58ac0ccf6fdd7fdc0fd69eb5e6b6d4c3a0b7.ipa",
+          "size": 118993597,
+          "minOSVersion": "10.0"
+        }
+      ]
     }
   ],
   "news": []
