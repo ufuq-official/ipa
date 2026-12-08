@@ -551,14 +551,14 @@
       ]
     },
     {
-      "name": "Clnemana X",
+      "name": "Cinemana X",
       "bundleIdentifier": "com.foox.cinemanaa.x",
       "developerName": "Unknown",
-      "localizedDescription": "Clnemana X — 4.1.0",
+      "localizedDescription": "Cinemana X — 4.1.0",
       "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-foox-cinemanaa-x-87a16b9c.png",
       "version": "4.1.0",
       "versionDate": "2026-12-05",
-      "versionDescription": "Clnemana X — 4.1.0",
+      "versionDescription": "Cinemana X — 4.1.0",
       "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-9cfda1452a6d6d707052584dc325d2a8f6f1f65cfa88fe44e94426e275572bbe.ipa",
       "size": 133442376,
       "minOSVersion": "10.0",
@@ -567,7 +567,7 @@
           "version": "4.1.0",
           "buildVersion": "8",
           "date": "2026-12-05",
-          "localizedDescription": "Clnemana X — 4.1.0",
+          "localizedDescription": "Cinemana X — 4.1.0",
           "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-9cfda1452a6d6d707052584dc325d2a8f6f1f65cfa88fe44e94426e275572bbe.ipa",
           "size": 133442376,
           "minOSVersion": "10.0"
@@ -1650,6 +1650,150 @@
           "localizedDescription": "Shadow Fight 3  — 1.28.1",
           "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-903a15cacf95fe83efd36617ad5b58ac0ccf6fdd7fdc0fd69eb5e6b6d4c3a0b7.ipa",
           "size": 118993597,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Cookie Run: Kingdom ",
+      "bundleIdentifier": "com.devsisters.ck",
+      "developerName": "Unknown",
+      "localizedDescription": "Cookie Run: Kingdom  — 3.1.101",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-devsisters-ck-c29cdd8c.png",
+      "version": "3.1.101",
+      "versionDate": "2026-12-08",
+      "versionDescription": "Cookie Run: Kingdom  — 3.1.101",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-759bb5bda7cf32fd73e079a3b045f2fe0ee184330cac60a82519a1d44f43cdf0.ipa",
+      "size": 993697343,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.1.101",
+          "buildVersion": "65907",
+          "date": "2026-12-08",
+          "localizedDescription": "Cookie Run: Kingdom  — 3.1.101",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-759bb5bda7cf32fd73e079a3b045f2fe0ee184330cac60a82519a1d44f43cdf0.ipa",
+          "size": 993697343,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Stickman Pirates ",
+      "bundleIdentifier": "com.mana.stickman.pirate.fight",
+      "developerName": "Unknown",
+      "localizedDescription": "Stickman Pirates  — 2.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-mana-stickman-pirate-fight-7a7c546f.png",
+      "version": "2.0",
+      "versionDate": "2026-12-08",
+      "versionDescription": "Stickman Pirates  — 2.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-004c724d144ee33b7669fb7285d0a12e6e4ca1a559715f620e888155648d1021.ipa",
+      "size": 144733880,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.0",
+          "buildVersion": "1",
+          "date": "2026-12-08",
+          "localizedDescription": "Stickman Pirates  — 2.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-004c724d144ee33b7669fb7285d0a12e6e4ca1a559715f620e888155648d1021.ipa",
+          "size": 144733880,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Angry Birds",
+      "bundleIdentifier": "com.rovio.abcasual",
+      "developerName": "Unknown",
+      "localizedDescription": "Angry Birds — 2.4.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-rovio-abcasual-391c2d34.png",
+      "version": "2.4.0",
+      "versionDate": "2026-12-08",
+      "versionDescription": "Angry Birds — 2.4.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-42a608a8bc6b49de1cb892241e714ca518bc4cd193ad153f7e470ff20be6beb7.ipa",
+      "size": 133381274,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.4.0",
+          "buildVersion": "15732",
+          "date": "2026-12-08",
+          "localizedDescription": "Angry Birds — 2.4.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-42a608a8bc6b49de1cb892241e714ca518bc4cd193ad153f7e470ff20be6beb7.ipa",
+          "size": 133381274,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Sonic Forces ",
+      "bundleIdentifier": "com.sega.sonic2017ios",
+      "developerName": "Unknown",
+      "localizedDescription": "Sonic Forces  — 4.4.1",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-sega-sonic2017ios-05215980.png",
+      "version": "4.4.1",
+      "versionDate": "2026-12-08",
+      "versionDescription": "Sonic Forces  — 4.4.1",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-d36527d0658c1ca78f898231fff0466a0b3b4dbb1946b927cfd98458e2f75a9a.ipa",
+      "size": 177715578,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "4.4.1",
+          "buildVersion": "1222138100",
+          "date": "2026-12-08",
+          "localizedDescription": "Sonic Forces  — 4.4.1",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-d36527d0658c1ca78f898231fff0466a0b3b4dbb1946b927cfd98458e2f75a9a.ipa",
+          "size": 177715578,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Army Commander",
+      "bundleIdentifier": "com.iu.armypioneer",
+      "developerName": "Unknown",
+      "localizedDescription": "Army Commander — 1.2",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-iu-armypioneer-782e67f7.png",
+      "version": "1.2",
+      "versionDate": "2026-12-08",
+      "versionDescription": "Army Commander — 1.2",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-22d6ce17d98b4af9558fc4333d86f3e9e000d7c48f3283b726a193168f324137.ipa",
+      "size": 98822125,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.2",
+          "buildVersion": "6811",
+          "date": "2026-12-08",
+          "localizedDescription": "Army Commander — 1.2",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-22d6ce17d98b4af9558fc4333d86f3e9e000d7c48f3283b726a193168f324137.ipa",
+          "size": 98822125,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Car Simulator 2 ",
+      "bundleIdentifier": "com.oppanagames.car.simulator",
+      "developerName": "Unknown",
+      "localizedDescription": "Car Simulator 2  — 1.60.3",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-oppanagames-car-simulator-1138bca6.png",
+      "version": "1.60.3",
+      "versionDate": "2026-12-08",
+      "versionDescription": "Car Simulator 2  — 1.60.3",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-47e2b817d6f5acd323ad888b3a8b2a1f1313357a6240483bb43d0c0ad9464352.ipa",
+      "size": 997386286,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.60.3",
+          "buildVersion": "263",
+          "date": "2026-12-08",
+          "localizedDescription": "Car Simulator 2  — 1.60.3",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-47e2b817d6f5acd323ad888b3a8b2a1f1313357a6240483bb43d0c0ad9464352.ipa",
+          "size": 997386286,
           "minOSVersion": "10.0"
         }
       ]
