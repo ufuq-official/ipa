@@ -20,10 +20,28 @@ function Run-Gh {
     if ($LASTEXITCODE -ne 0) { throw "GitHub CLI failed (exit $LASTEXITCODE)." }
 }
 
+function Read-GhApi {
+    param([string]$Endpoint)
+    for ($retry=1; $retry -le 12; $retry++) {
+        $errFile = [IO.Path]::GetTempFileName()
+        try {
+            $result = & $script:Gh api $Endpoint 2> $errFile
+            $rc = $LASTEXITCODE
+            if ($rc -eq 0) { return $result }
+            $detail = Get-Content -LiteralPath $errFile -Raw
+            if ($detail -match 'HTTP (401|403|404|422)' -and $detail -notmatch 'rate limit') {
+                throw "GitHub API rejected the request: $detail"
+            }
+            Write-Host "GitHub API unavailable ($retry/12). Waiting for connection..." -ForegroundColor Yellow
+        } finally { Remove-Item -LiteralPath $errFile -ErrorAction SilentlyContinue }
+        if ($retry -lt 12) { Start-Sleep -Seconds ([Math]::Min(60, 10*$retry)) }
+    }
+    throw 'NETWORK_STOP: GitHub API remains unavailable. Batch paused; reselect files after reconnecting. Verified assets will be skipped.'
+}
 function Get-Assets {
     $page = 1
     do {
-        $rows = @((Run-Gh api "repos/$Repo/releases/$script:ReleaseId/assets?per_page=100&page=$page" | Out-String) | ConvertFrom-Json)
+        $rows = @((Read-GhApi "repos/$Repo/releases/$script:ReleaseId/assets?per_page=100&page=$page" | Out-String) | ConvertFrom-Json)
         foreach ($row in $rows) { if ($null -ne $row) { $row } }
         $page++
     } while ($rows.Count -eq 100)
@@ -49,7 +67,7 @@ function Send-IPA($item,$hash,$asset) {
             # Stream the original file. The token is passed only on stdin, never in command-line arguments.
             $url = "https://uploads.github.com/repos/$Repo/releases/$script:ReleaseId/assets?name=$asset"
             $config = 'header = "Authorization: Bearer '+$script:Token+'"'
-            $code = $config | & curl.exe --globoff --config - --request POST --upload-file ($item.FullName) --header 'Content-Type: application/octet-stream' --connect-timeout 30 --speed-limit 1024 --speed-time 120 --progress-bar --output $response --write-out '%{http_code}' $url
+            $code = $config | & curl.exe --globoff --http1.1 --config - --request POST --upload-file ($item.FullName) --header 'Content-Type: application/octet-stream' --connect-timeout 30 --speed-limit 256 --speed-time 180 --progress-bar --output $response --write-out '%{http_code}' $url
             $curlExit = $LASTEXITCODE
             if ($curlExit -in @(2,3,26)) { throw "Local curl argument or file read error ($curlExit). Check the file path; retrying will not help." }
             $rows = @(Get-Assets)
@@ -78,7 +96,7 @@ function Select-IPA {
 }
 try {
     $Host.UI.RawUI.WindowTitle = 'Ufuq IPA Uploader'
-    Write-Host 'Ufuq IPA Uploader v1.2.2 | ufuq-official/ipa' -ForegroundColor Cyan
+    Write-Host 'Ufuq IPA Uploader v1.2.3 | ufuq-official/ipa' -ForegroundColor Cyan
     if (-not $Files) { $Files = @(Select-IPA) }
     if (-not $Files) { Write-Host 'No files selected.'; exit 0 }
     $confirm = [System.Windows.Forms.MessageBox]::Show("These IPA files will be published publicly on GitHub. Continue only if you are authorized to distribute every selected file.","Confirm publication",'YesNo','Warning')
@@ -103,10 +121,10 @@ try {
     }
     # Fetch JSON using single endpoint arguments; avoid PowerShell comma splitting.
     Write-Host 'Checking repository access...' -ForegroundColor Cyan
-    $repoInfo = (Run-Gh api "repos/$Repo" | Out-String) | ConvertFrom-Json
+    $repoInfo = (Read-GhApi "repos/$Repo" | Out-String) | ConvertFrom-Json
     if ($repoInfo.permissions.push -ne $true) { throw "This GitHub account cannot publish to $Repo. Switch to your authorized account using gh auth switch." }
     Write-Host 'Reading release information...' -ForegroundColor Cyan
-    $release = (Run-Gh api "repos/$Repo/releases/tags/$Tag" | Out-String) | ConvertFrom-Json
+    $release = (Read-GhApi "repos/$Repo/releases/tags/$Tag" | Out-String) | ConvertFrom-Json
     if ($release.draft) { throw 'The target release is a draft.' }
     $script:ReleaseId = $release.id
     if (-not (Get-Command curl.exe -ErrorAction SilentlyContinue)) { throw 'Windows curl.exe is required. Update Windows or install official curl.' }
@@ -131,6 +149,12 @@ try {
             Write-Host "VERIFIED: $($item.Name)" -ForegroundColor Green
             $ok++
         } catch {
+            if ($_.Exception.Message.StartsWith('NETWORK_STOP:')) {
+                Write-Host $_.Exception.Message -ForegroundColor Yellow
+                Write-Host "Verified before interruption: $ok. Remaining files have not been marked as failed." -ForegroundColor Yellow
+                Write-Host "After reconnecting, select the same files again." -ForegroundColor Yellow
+                exit 2
+            }
             $failed++
             Write-Host "FAILED: $file - $($_.Exception.Message)" -ForegroundColor Red
         }
