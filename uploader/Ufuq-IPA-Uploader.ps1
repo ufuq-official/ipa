@@ -49,8 +49,9 @@ function Send-IPA($item,$hash,$asset) {
             # Stream the original file. The token is passed only on stdin, never in command-line arguments.
             $url = "https://uploads.github.com/repos/$Repo/releases/$script:ReleaseId/assets?name=$asset"
             $config = 'header = "Authorization: Bearer '+$script:Token+'"'
-            $code = $config | & curl.exe --config - --request POST --upload-file $item.FullName --header 'Content-Type: application/octet-stream' --connect-timeout 30 --speed-limit 1024 --speed-time 120 --progress-bar --output $response --write-out '%{http_code}' $url
+            $code = $config | & curl.exe --globoff --config - --request POST --upload-file ($item.FullName) --header 'Content-Type: application/octet-stream' --connect-timeout 30 --speed-limit 1024 --speed-time 120 --progress-bar --output $response --write-out '%{http_code}' $url
             $curlExit = $LASTEXITCODE
+            if ($curlExit -in @(2,3,26)) { throw "Local curl argument or file read error ($curlExit). Check the file path; retrying will not help." }
             $rows = @(Get-Assets)
             if (Find-VerifiedAsset $rows $hash $item.Length) { return }
             if ($code -in @('401','403','404','413','422') -and $curlExit -eq 0) { throw "GitHub rejected upload (HTTP $code). Check permissions, size or asset conflict." }
@@ -77,7 +78,7 @@ function Select-IPA {
 }
 try {
     $Host.UI.RawUI.WindowTitle = 'Ufuq IPA Uploader'
-    Write-Host 'Ufuq IPA Uploader v1.2.1 | ufuq-official/ipa' -ForegroundColor Cyan
+    Write-Host 'Ufuq IPA Uploader v1.2.2 | ufuq-official/ipa' -ForegroundColor Cyan
     if (-not $Files) { $Files = @(Select-IPA) }
     if (-not $Files) { Write-Host 'No files selected.'; exit 0 }
     $confirm = [System.Windows.Forms.MessageBox]::Show("These IPA files will be published publicly on GitHub. Continue only if you are authorized to distribute every selected file.","Confirm publication",'YesNo','Warning')
