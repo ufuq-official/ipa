@@ -20,5 +20,16 @@
     "name": "GTA VIP",
     "reason": "different asset with same version/build",
     "version": "1.0"
+  },
+  "855286406": {
+    "assetName": "ufuq-9a3433a4e3da884bf29468a1fb0efe5eb24e94de407272e9d7f0b203a9897005.ipa",
+    "buildVersion": "1",
+    "bundleIdentifier": "com.animecloud.rm",
+    "currentName": "Anime Cloud",
+    "currentVersion": "6.5",
+    "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-9a3433a4e3da884bf29468a1fb0efe5eb24e94de407272e9d7f0b203a9897005.ipa",
+    "name": "Anime Cloud",
+    "reason": "different asset with same version/build",
+    "version": "6.5"
   }
 }

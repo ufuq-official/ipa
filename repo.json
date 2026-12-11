@@ -914,15 +914,33 @@
       "name": "Car Parking",
       "bundleIdentifier": "com.aidana.cardriving.ios",
       "developerName": "Unknown",
-      "localizedDescription": "Car Parking — 4.8.8",
+      "localizedDescription": "Car Parking — 4.9.8",
       "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-aidana-cardriving-ios-df38053d.png",
-      "version": "4.8.8",
-      "versionDate": "2026-12-05",
-      "versionDescription": "Car Parking — 4.8.8",
-      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-9444704142733e082ee9ba686fb2b02f993327a912081ec2a9e8c158da266f5a.ipa",
-      "size": 989883428,
+      "version": "4.9.8",
+      "versionDate": "2026-12-08",
+      "versionDescription": "Car Parking — 4.9.8",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-db2485ab471787cad8a208deb4a69b4228010b8258c344f3be794d5daf8b7c21.ipa",
+      "size": 1934027444,
       "minOSVersion": "10.0",
       "versions": [
+        {
+          "version": "4.9.8",
+          "buildVersion": "227",
+          "date": "2026-12-08",
+          "localizedDescription": "Car Parking — 4.9.8",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-db2485ab471787cad8a208deb4a69b4228010b8258c344f3be794d5daf8b7c21.ipa",
+          "size": 1934027444,
+          "minOSVersion": "10.0"
+        },
+        {
+          "version": "4.9.7",
+          "buildVersion": "174",
+          "date": "2026-12-09",
+          "localizedDescription": "Car Parking — 4.9.7",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-185057f916026a62014e6bdfb590f899cb60f46ff3298f65698b54674ca4641f.ipa",
+          "size": 1887781614,
+          "minOSVersion": "10.0"
+        },
         {
           "version": "4.8.8",
           "buildVersion": "109",
@@ -1610,15 +1628,24 @@
       "name": "PvZ 2 ",
       "bundleIdentifier": "com.popcap.ios.PvZ2",
       "developerName": "Unknown",
-      "localizedDescription": "PvZ 2  — 686",
+      "localizedDescription": "PvZ 2  — 887",
       "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-popcap-ios-pvz2-4dcf655c.png",
-      "version": "686",
-      "versionDate": "2026-12-08",
-      "versionDescription": "PvZ 2  — 686",
-      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-d43d0307e59f2c40d356b7b691eeea1e6629ee7c100ba59371e625d7cfef3391.ipa",
-      "size": 110475902,
+      "version": "887",
+      "versionDate": "2026-12-09",
+      "versionDescription": "PvZ 2  — 887",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-c1a5290d3076d9fe494365ead517a59014e494b39c6a1a79d5764f3e2c21b661.ipa",
+      "size": 127538877,
       "minOSVersion": "10.0",
       "versions": [
+        {
+          "version": "887",
+          "buildVersion": "11.4.1",
+          "date": "2026-12-09",
+          "localizedDescription": "PvZ 2  — 887",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-c1a5290d3076d9fe494365ead517a59014e494b39c6a1a79d5764f3e2c21b661.ipa",
+          "size": 127538877,
+          "minOSVersion": "10.0"
+        },
         {
           "version": "686",
           "buildVersion": "9.7.2",
@@ -1778,15 +1805,24 @@
       "name": "Car Simulator 2 ",
       "bundleIdentifier": "com.oppanagames.car.simulator",
       "developerName": "Unknown",
-      "localizedDescription": "Car Simulator 2  — 1.60.3",
+      "localizedDescription": "Car Simulator 2  — 1.64.12",
       "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-oppanagames-car-simulator-1138bca6.png",
-      "version": "1.60.3",
-      "versionDate": "2026-12-08",
-      "versionDescription": "Car Simulator 2  — 1.60.3",
-      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-47e2b817d6f5acd323ad888b3a8b2a1f1313357a6240483bb43d0c0ad9464352.ipa",
-      "size": 997386286,
+      "version": "1.64.12",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Car Simulator 2  — 1.64.12",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-ccb5f0e30bed4f4cd8af0229e3235a93efbc0985082fb147ac08ef2ec6b66571.ipa",
+      "size": 1073029106,
       "minOSVersion": "10.0",
       "versions": [
+        {
+          "version": "1.64.12",
+          "buildVersion": "361",
+          "date": "2026-12-09",
+          "localizedDescription": "Car Simulator 2  — 1.64.12",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-ccb5f0e30bed4f4cd8af0229e3235a93efbc0985082fb147ac08ef2ec6b66571.ipa",
+          "size": 1073029106,
+          "minOSVersion": "10.0"
+        },
         {
           "version": "1.60.3",
           "buildVersion": "263",
@@ -1794,6 +1830,1302 @@
           "localizedDescription": "Car Simulator 2  — 1.60.3",
           "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-47e2b817d6f5acd323ad888b3a8b2a1f1313357a6240483bb43d0c0ad9464352.ipa",
           "size": 997386286,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Fwd Assault ",
+      "bundleIdentifier": "com.blayzegames.newfps",
+      "developerName": "Unknown",
+      "localizedDescription": "Fwd Assault  — 1.2082.3",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-blayzegames-newfps-4ba7b9e1.png",
+      "version": "1.2082.3",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Fwd Assault  — 1.2082.3",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-430085ec760bb1cc71b7cc1c18495d705ea07bcf771ef13683c9eb774e554100.ipa",
+      "size": 458711679,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.2082.3",
+          "buildVersion": "470",
+          "date": "2026-12-09",
+          "localizedDescription": "Fwd Assault  — 1.2082.3",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-430085ec760bb1cc71b7cc1c18495d705ea07bcf771ef13683c9eb774e554100.ipa",
+          "size": 458711679,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Hero Park 2 ",
+      "bundleIdentifier": "com.funflavorgames.heropark2",
+      "developerName": "Unknown",
+      "localizedDescription": "Hero Park 2  — 1.0.5",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-funflavorgames-heropark2-35550643.png",
+      "version": "1.0.5",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Hero Park 2  — 1.0.5",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-d256c49fb5cc5c393e8ff9375a5c02a57ce427ac5592aa4d8a583bb420bdf203.ipa",
+      "size": 113564467,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.5",
+          "buildVersion": "105",
+          "date": "2026-12-09",
+          "localizedDescription": "Hero Park 2  — 1.0.5",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-d256c49fb5cc5c393e8ff9375a5c02a57ce427ac5592aa4d8a583bb420bdf203.ipa",
+          "size": 113564467,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Block Blast! ",
+      "bundleIdentifier": "com.blockpuzzle.us.ios",
+      "developerName": "Unknown",
+      "localizedDescription": "Block Blast!  — 7.1.4",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-blockpuzzle-us-ios-280de394.png",
+      "version": "7.1.4",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Block Blast!  — 7.1.4",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-3a014c68445bb45d4ee57573e30b9466229e47ec910646cad3a0a405af0f993a.ipa",
+      "size": 92767400,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "7.1.4",
+          "buildVersion": "7141",
+          "date": "2026-12-09",
+          "localizedDescription": "Block Blast!  — 7.1.4",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-3a014c68445bb45d4ee57573e30b9466229e47ec910646cad3a0a405af0f993a.ipa",
+          "size": 92767400,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "SonicDash ",
+      "bundleIdentifier": "com.sega.sonicdash",
+      "developerName": "Unknown",
+      "localizedDescription": "SonicDash  — 9.3.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-sega-sonicdash-98fc91b0.png",
+      "version": "9.3.0",
+      "versionDate": "2026-12-09",
+      "versionDescription": "SonicDash  — 9.3.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-490675cffdf7fb14591141549c4c9763bf5e0290a708b2cd8699b63a49e07a1d.ipa",
+      "size": 232843780,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "9.3.0",
+          "buildVersion": "1826039440",
+          "date": "2026-12-09",
+          "localizedDescription": "SonicDash  — 9.3.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-490675cffdf7fb14591141549c4c9763bf5e0290a708b2cd8699b63a49e07a1d.ipa",
+          "size": 232843780,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Vozi Pro",
+      "bundleIdentifier": "com.vozi.vozi",
+      "developerName": "Unknown",
+      "localizedDescription": "Vozi Pro — 1.0.2",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-vozi-vozi-f7b83264.png",
+      "version": "1.0.2",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Vozi Pro — 1.0.2",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-045d06e16f1fb34dc38811d0df9ca5bbdbef81a026044d286a5c43bab8f86f4e.ipa",
+      "size": 12803948,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "3",
+          "date": "2026-12-09",
+          "localizedDescription": "Vozi Pro — 1.0.2",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-045d06e16f1fb34dc38811d0df9ca5bbdbef81a026044d286a5c43bab8f86f4e.ipa",
+          "size": 12803948,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "دراما لايف",
+      "bundleIdentifier": "com.drama.live.mobarayat.koora",
+      "developerName": "Unknown",
+      "localizedDescription": "دراما لايف — 1.0.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-drama-live-mobarayat-koora-f59f82cf.png",
+      "version": "1.0.0",
+      "versionDate": "2026-12-09",
+      "versionDescription": "دراما لايف — 1.0.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-3f279037f60401e706454d5e310eff070ff3dab678145ae12464aa0b447d3900.ipa",
+      "size": 23229966,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "3",
+          "date": "2026-12-09",
+          "localizedDescription": "دراما لايف — 1.0.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-3f279037f60401e706454d5e310eff070ff3dab678145ae12464aa0b447d3900.ipa",
+          "size": 23229966,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Pizza Ready",
+      "bundleIdentifier": "io.supercent.pizzaidle",
+      "developerName": "Unknown",
+      "localizedDescription": "Pizza Ready — 58.1.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/io-supercent-pizzaidle-b16ba5c9.png",
+      "version": "58.1.0",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Pizza Ready — 58.1.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-79d98be6a558fd960f2408a06cdfe77068d4d131b31ffa22b28e7525b36ceaac.ipa",
+      "size": 141957151,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "58.1.0",
+          "buildVersion": "59",
+          "date": "2026-12-09",
+          "localizedDescription": "Pizza Ready — 58.1.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-79d98be6a558fd960f2408a06cdfe77068d4d131b31ffa22b28e7525b36ceaac.ipa",
+          "size": 141957151,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Negamon Lite: Monster Battle ",
+      "bundleIdentifier": "ngx.monster.battle.master.trainer.island",
+      "developerName": "Unknown",
+      "localizedDescription": "Negamon Lite: Monster Battle  — 1.4",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/ngx-monster-battle-master-trainer-island-8936b4a7.png",
+      "version": "1.4",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Negamon Lite: Monster Battle  — 1.4",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-ac852ee2432eaea0e62daeddd8f3e29aee45885463c0009ff4deefc4c06a6671.ipa",
+      "size": 171099181,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.4",
+          "buildVersion": "1",
+          "date": "2026-12-09",
+          "localizedDescription": "Negamon Lite: Monster Battle  — 1.4",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-ac852ee2432eaea0e62daeddd8f3e29aee45885463c0009ff4deefc4c06a6671.ipa",
+          "size": 171099181,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Free Fire",
+      "bundleIdentifier": "com.dts.freefirethx",
+      "developerName": "Unknown",
+      "localizedDescription": "Free Fire — 1.103.1",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-dts-freefirethx-e1910071.png",
+      "version": "1.103.1",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Free Fire — 1.103.1",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-90b16d4279b222bea162932faa2ab56449940ae6912bcf9723c61fcaa012bc39.ipa",
+      "size": 627036630,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.103.1",
+          "buildVersion": "2019117061",
+          "date": "2026-12-09",
+          "localizedDescription": "Free Fire — 1.103.1",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-90b16d4279b222bea162932faa2ab56449940ae6912bcf9723c61fcaa012bc39.ipa",
+          "size": 627036630,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": " Dice Dreams™",
+      "bundleIdentifier": "com.superplaystudios.dicedreams",
+      "developerName": "Unknown",
+      "localizedDescription": " Dice Dreams™ — 1.78.1",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-superplaystudios-dicedreams-96e1c9dc.png",
+      "version": "1.78.1",
+      "versionDate": "2026-12-09",
+      "versionDescription": " Dice Dreams™ — 1.78.1",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-8f51f1145287ef1cb163a712413e46b537622dcc24fc10f21fc740ff1dff2d15.ipa",
+      "size": 181577819,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.78.1",
+          "buildVersion": "17772",
+          "date": "2026-12-09",
+          "localizedDescription": " Dice Dreams™ — 1.78.1",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-8f51f1145287ef1cb163a712413e46b537622dcc24fc10f21fc740ff1dff2d15.ipa",
+          "size": 181577819,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Rogue Assault",
+      "bundleIdentifier": "com.kixeye.warcommanderrogueassault",
+      "developerName": "Unknown",
+      "localizedDescription": "Rogue Assault — 10.8.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-kixeye-warcommanderrogueassault-cb94cce8.png",
+      "version": "10.8.0",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Rogue Assault — 10.8.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-e60be3bc8413486170f21082a31df57330e38f6ae135fded37dc4662fe24dc8e.ipa",
+      "size": 222063767,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "10.8.0",
+          "buildVersion": "0.30280527.0.60424",
+          "date": "2026-12-09",
+          "localizedDescription": "Rogue Assault — 10.8.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-e60be3bc8413486170f21082a31df57330e38f6ae135fded37dc4662fe24dc8e.ipa",
+          "size": 222063767,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Royal Match ",
+      "bundleIdentifier": "com.dreamgames.royalmatch",
+      "developerName": "Unknown",
+      "localizedDescription": "Royal Match  — 34386",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-dreamgames-royalmatch-7b08196e.png",
+      "version": "34386",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Royal Match  — 34386",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-ba229e296f74508d2c3337f60a460d5f5781268b4b4066e4f98b0ec9c134864b.ipa",
+      "size": 198160693,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "34386",
+          "buildVersion": "34386",
+          "date": "2026-12-09",
+          "localizedDescription": "Royal Match  — 34386",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-ba229e296f74508d2c3337f60a460d5f5781268b4b4066e4f98b0ec9c134864b.ipa",
+          "size": 198160693,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Spacetoon Go",
+      "bundleIdentifier": "com.spacetoon.spacetoongo",
+      "developerName": "Unknown",
+      "localizedDescription": "Spacetoon Go — 2.37.1",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-spacetoon-spacetoongo-7b24a9b7.png",
+      "version": "2.37.1",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Spacetoon Go — 2.37.1",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-352ac1ef83ce268aeffa593592df5c21d3c80763f68bd6d6f31bf223516f4f80.ipa",
+      "size": 30922367,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.37.1",
+          "buildVersion": "1",
+          "date": "2026-12-09",
+          "localizedDescription": "Spacetoon Go — 2.37.1",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-352ac1ef83ce268aeffa593592df5c21d3c80763f68bd6d6f31bf223516f4f80.ipa",
+          "size": 30922367,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "الجوكر",
+      "bundleIdentifier": "joker.app",
+      "developerName": "Unknown",
+      "localizedDescription": "الجوكر — 1.0.40",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/joker-app-f5fe6e87.png",
+      "version": "1.0.40",
+      "versionDate": "2026-12-09",
+      "versionDescription": "الجوكر — 1.0.40",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-4b3509200e5e815d8e003f6aad4c58c201c509b50f311accf50c7e8d81d75cb9.ipa",
+      "size": 46476904,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.40",
+          "buildVersion": "40",
+          "date": "2026-12-09",
+          "localizedDescription": "الجوكر — 1.0.40",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-4b3509200e5e815d8e003f6aad4c58c201c509b50f311accf50c7e8d81d75cb9.ipa",
+          "size": 46476904,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "365Scores",
+      "bundleIdentifier": "com.365scores.365scroesapp",
+      "developerName": "Unknown",
+      "localizedDescription": "365Scores — 6.2.5",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-365scores-365scroesapp-02d8bccb.png",
+      "version": "6.2.5",
+      "versionDate": "2026-12-09",
+      "versionDescription": "365Scores — 6.2.5",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-d45fe2c4e03b299238a5ba56201c56fa710085abc046eb1de52fe44c21b5f926.ipa",
+      "size": 61361408,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "6.2.5",
+          "buildVersion": "251",
+          "date": "2026-12-09",
+          "localizedDescription": "365Scores — 6.2.5",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-d45fe2c4e03b299238a5ba56201c56fa710085abc046eb1de52fe44c21b5f926.ipa",
+          "size": 61361408,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Race Master",
+      "bundleIdentifier": "com.easygames.race",
+      "developerName": "Unknown",
+      "localizedDescription": "Race Master — 3.6.3",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-easygames-race-9addee9d.png",
+      "version": "3.6.3",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Race Master — 3.6.3",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-018e2945a5b3f6f93d751006228982e1e3e26ebfa99b5b5e52c9fe381d95afc4.ipa",
+      "size": 194495111,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.6.3",
+          "buildVersion": "402",
+          "date": "2026-12-09",
+          "localizedDescription": "Race Master — 3.6.3",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-018e2945a5b3f6f93d751006228982e1e3e26ebfa99b5b5e52c9fe381d95afc4.ipa",
+          "size": 194495111,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "SimCity",
+      "bundleIdentifier": "com.ea.simcitymobile.bv",
+      "developerName": "Unknown",
+      "localizedDescription": "SimCity — 1.71.1",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-ea-simcitymobile-bv-302ca11d.png",
+      "version": "1.71.1",
+      "versionDate": "2026-12-09",
+      "versionDescription": "SimCity — 1.71.1",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-1bcee16ff4a0c9be9601bf610c33dcd22999eda5b81cd7dd901ac6eb064bf7e6.ipa",
+      "size": 316827686,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "1.71.1",
+          "buildVersion": "1.71.1.147059",
+          "date": "2026-12-09",
+          "localizedDescription": "SimCity — 1.71.1",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-1bcee16ff4a0c9be9601bf610c33dcd22999eda5b81cd7dd901ac6eb064bf7e6.ipa",
+          "size": 316827686,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
+      "name": "Reel TV",
+      "bundleIdentifier": "watch.drama.short.tv",
+      "developerName": "Unknown",
+      "localizedDescription": "Reel TV — 2.0.40",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/watch-drama-short-tv-3074346e.png",
+      "version": "2.0.40",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Reel TV — 2.0.40",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-c3dd63f3a08edf329994989453f04b2437469788049eb66af5dd972d3f09a3d1.ipa",
+      "size": 50436080,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.0.40",
+          "buildVersion": "0",
+          "date": "2026-12-09",
+          "localizedDescription": "Reel TV — 2.0.40",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-c3dd63f3a08edf329994989453f04b2437469788049eb66af5dd972d3f09a3d1.ipa",
+          "size": 50436080,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "StrymTV",
+      "bundleIdentifier": "com.SBTApps.StrymTVApp",
+      "developerName": "Unknown",
+      "localizedDescription": "StrymTV — 1.0.4",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-sbtapps-strymtvapp-54e1fea9.png",
+      "version": "1.0.4",
+      "versionDate": "2026-12-09",
+      "versionDescription": "StrymTV — 1.0.4",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-f4b58469570367818fede6f7e7708c28d3adc57bf41c85c30ee221f153fbda33.ipa",
+      "size": 10745229,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "buildVersion": "2155",
+          "date": "2026-12-09",
+          "localizedDescription": "StrymTV — 1.0.4",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-f4b58469570367818fede6f7e7708c28d3adc57bf41c85c30ee221f153fbda33.ipa",
+          "size": 10745229,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "RookTV",
+      "bundleIdentifier": "com.rooktvmedia.saras",
+      "developerName": "Unknown",
+      "localizedDescription": "RookTV — 1.0.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-rooktvmedia-saras-74335f16.png",
+      "version": "1.0.0",
+      "versionDate": "2026-12-09",
+      "versionDescription": "RookTV — 1.0.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-d64d78a9810db4267c27dfefe8d5db6bd9ae3470a51f3d7f5eae220d0624fddd.ipa",
+      "size": 36086523,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-09",
+          "localizedDescription": "RookTV — 1.0.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-d64d78a9810db4267c27dfefe8d5db6bd9ae3470a51f3d7f5eae220d0624fddd.ipa",
+          "size": 36086523,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "TV Plus",
+      "bundleIdentifier": "tv.plus.shahid.watch.ios",
+      "developerName": "Unknown",
+      "localizedDescription": "TV Plus — 2.0.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/tv-plus-shahid-watch-ios-39af640e.png",
+      "version": "2.0.0",
+      "versionDate": "2026-12-09",
+      "versionDescription": "TV Plus — 2.0.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-fc206725803682d50293bd60afc6b443a652c73e6e461c1fd3c28e9ad112e509.ipa",
+      "size": 53305392,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "buildVersion": "6",
+          "date": "2026-12-09",
+          "localizedDescription": "TV Plus — 2.0.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-fc206725803682d50293bd60afc6b443a652c73e6e461c1fd3c28e9ad112e509.ipa",
+          "size": 53305392,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "djay - RCS",
+      "bundleIdentifier": "com.algoriddim.djay-iphone-free",
+      "developerName": "Unknown",
+      "localizedDescription": "djay - RCS — 5.2.7",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-algoriddim-djay-iphone-free-90d888b3.png",
+      "version": "5.2.7",
+      "versionDate": "2026-12-09",
+      "versionDescription": "djay - RCS — 5.2.7",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-c73654cadf6ab3b6638a5619ee87681d83de176df3517dc59bbea2d6047e7b5a.ipa",
+      "size": 167325119,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "5.2.7",
+          "buildVersion": "61096",
+          "date": "2026-12-09",
+          "localizedDescription": "djay - RCS — 5.2.7",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-c73654cadf6ab3b6638a5619ee87681d83de176df3517dc59bbea2d6047e7b5a.ipa",
+          "size": 167325119,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Netflix",
+      "bundleIdentifier": "com.chengzu.book",
+      "developerName": "Unknown",
+      "localizedDescription": "Netflix — 3.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-chengzu-book-2045ef92.png",
+      "version": "3.0",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Netflix — 3.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-1158dcb992ac4228364b8c9f12c6e16be26462da1ec731fbda9205f0224d09ab.ipa",
+      "size": 32470679,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.0",
+          "buildVersion": "25032702",
+          "date": "2026-12-09",
+          "localizedDescription": "Netflix — 3.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-1158dcb992ac4228364b8c9f12c6e16be26462da1ec731fbda9205f0224d09ab.ipa",
+          "size": 32470679,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "حلقة اليوم",
+      "bundleIdentifier": "aiapps.Todays-Video",
+      "developerName": "Unknown",
+      "localizedDescription": "حلقة اليوم — 5",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/aiapps-todays-video-d13a9064.png",
+      "version": "5",
+      "versionDate": "2026-12-09",
+      "versionDescription": "حلقة اليوم — 5",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-3c186d50583994064f7210f3a07e4fc83280d6552d9ee94f40b6a194e203c628.ipa",
+      "size": 7739630,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "5",
+          "buildVersion": "1",
+          "date": "2026-12-09",
+          "localizedDescription": "حلقة اليوم — 5",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-3c186d50583994064f7210f3a07e4fc83280d6552d9ee94f40b6a194e203c628.ipa",
+          "size": 7739630,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "INSIDE",
+      "bundleIdentifier": "com.playdeadgames.inside.ios",
+      "developerName": "Unknown",
+      "localizedDescription": "INSIDE — 1.1.10",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-playdeadgames-inside-ios-9d8525fb.png",
+      "version": "1.1.10",
+      "versionDate": "2026-12-09",
+      "versionDescription": "INSIDE — 1.1.10",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-d7e63e20f546786d3287191a77f33f412101cdc412f55d85042f055b686037f8.ipa",
+      "size": 658664325,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.1.10",
+          "buildVersion": "18",
+          "date": "2026-12-09",
+          "localizedDescription": "INSIDE — 1.1.10",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-d7e63e20f546786d3287191a77f33f412101cdc412f55d85042f055b686037f8.ipa",
+          "size": 658664325,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Tellonym",
+      "bundleIdentifier": "de.tellonym.app25",
+      "developerName": "Unknown",
+      "localizedDescription": "Tellonym — 3.153.3",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/de-tellonym-app25-a6264b71.png",
+      "version": "3.153.3",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Tellonym — 3.153.3",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-eccdc92fa4965fcedc36aff7c78a9049e53e48ae5be70bd466b859d5a55676a0.ipa",
+      "size": 87169509,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.153.3",
+          "buildVersion": "2613",
+          "date": "2026-12-09",
+          "localizedDescription": "Tellonym — 3.153.3",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-eccdc92fa4965fcedc36aff7c78a9049e53e48ae5be70bd466b859d5a55676a0.ipa",
+          "size": 87169509,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Travel Town ",
+      "bundleIdentifier": "io.randomco.travel",
+      "developerName": "Unknown",
+      "localizedDescription": "Travel Town  — 2.12.1831",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/io-randomco-travel-a3ca59e1.png",
+      "version": "2.12.1831",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Travel Town  — 2.12.1831",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-48c94ad36638543f8c9b65dcd444e691ae55c0b6f0e047d7f326ce2d11610d0e.ipa",
+      "size": 157878279,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.12.1831",
+          "buildVersion": "91560",
+          "date": "2026-12-09",
+          "localizedDescription": "Travel Town  — 2.12.1831",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-48c94ad36638543f8c9b65dcd444e691ae55c0b6f0e047d7f326ce2d11610d0e.ipa",
+          "size": 157878279,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Coin Master ",
+      "bundleIdentifier": "com.mobile-softing.coinmaster",
+      "developerName": "Unknown",
+      "localizedDescription": "Coin Master  — 3.5.2790",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-mobile-softing-coinmaster-71094dd0.png",
+      "version": "3.5.2790",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Coin Master  — 3.5.2790",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-f71addb4944bdce42433c2b3e03f4d1ef1e8289cad9af7be57d9338039f90244.ipa",
+      "size": 117959843,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.5.2790",
+          "buildVersion": "613830",
+          "date": "2026-12-09",
+          "localizedDescription": "Coin Master  — 3.5.2790",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-f71addb4944bdce42433c2b3e03f4d1ef1e8289cad9af7be57d9338039f90244.ipa",
+          "size": 117959843,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Hill Climb 2 ",
+      "bundleIdentifier": "com.fingersoft.hillclimbracing2",
+      "developerName": "Unknown",
+      "localizedDescription": "Hill Climb 2  — 1.76.1",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-fingersoft-hillclimbracing2-ace7c36d.png",
+      "version": "1.76.1",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Hill Climb 2  — 1.76.1",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-ae1afc3a1a85027c987e1ce4eae04daa04a0cabf318bb09601e2b1e784b43b56.ipa",
+      "size": 236076825,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.76.1",
+          "buildVersion": "743",
+          "date": "2026-12-09",
+          "localizedDescription": "Hill Climb 2  — 1.76.1",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-ae1afc3a1a85027c987e1ce4eae04daa04a0cabf318bb09601e2b1e784b43b56.ipa",
+          "size": 236076825,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "King of Thieves ",
+      "bundleIdentifier": "com.zeptolab.thieves",
+      "developerName": "Unknown",
+      "localizedDescription": "King of Thieves  — 2.84.2",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-zeptolab-thieves-33efb22e.png",
+      "version": "2.84.2",
+      "versionDate": "2026-12-09",
+      "versionDescription": "King of Thieves  — 2.84.2",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-e4521372aacdfc38dd2c82f2ec53fb83a97f72c06c7bbac3855ccb647884e181.ipa",
+      "size": 308113734,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.84.2",
+          "buildVersion": "1816",
+          "date": "2026-12-09",
+          "localizedDescription": "King of Thieves  — 2.84.2",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-e4521372aacdfc38dd2c82f2ec53fb83a97f72c06c7bbac3855ccb647884e181.ipa",
+          "size": 308113734,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Just Survival ",
+      "bundleIdentifier": "com.zkgames.just.survival.multiplayer.online",
+      "developerName": "Unknown",
+      "localizedDescription": "Just Survival  — 0.5.2",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-zkgames-just-survival-multiplayer-online-8a07a47f.png",
+      "version": "0.5.2",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Just Survival  — 0.5.2",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-23e5c407f6d722969000e0d9af8f47ae80c240364983125a01419740c6b66b69.ipa",
+      "size": 496326214,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "0.5.2",
+          "buildVersion": "10",
+          "date": "2026-12-09",
+          "localizedDescription": "Just Survival  — 0.5.2",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-23e5c407f6d722969000e0d9af8f47ae80c240364983125a01419740c6b66b69.ipa",
+          "size": 496326214,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Superstore Story 3D ",
+      "bundleIdentifier": "com.twh011.market.simulator.manager",
+      "developerName": "Unknown",
+      "localizedDescription": "Superstore Story 3D  — 1.0.26",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-twh011-market-simulator-manager-f4a4fcef.png",
+      "version": "1.0.26",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Superstore Story 3D  — 1.0.26",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-520a9017d1513c6308db6ef9bc62f7671f7012fbdb8a0fb607dddc96ad864c72.ipa",
+      "size": 221690484,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.26",
+          "buildVersion": "1",
+          "date": "2026-12-09",
+          "localizedDescription": "Superstore Story 3D  — 1.0.26",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-520a9017d1513c6308db6ef9bc62f7671f7012fbdb8a0fb607dddc96ad864c72.ipa",
+          "size": 221690484,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Five Nights at Freddy's - ipafileshack",
+      "bundleIdentifier": "com.scottgames.fivenights",
+      "developerName": "Unknown",
+      "localizedDescription": "Five Nights at Freddy's - ipafileshack — 2.0.3",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-scottgames-fivenights-25a76448.png",
+      "version": "2.0.3",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Five Nights at Freddy's - ipafileshack — 2.0.3",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-0da40713ac542c651cb981c4c99d10a1f024bbda13cc1393f52aa2f25556d85d.ipa",
+      "size": 109301543,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.0.3",
+          "buildVersion": "3",
+          "date": "2026-12-09",
+          "localizedDescription": "Five Nights at Freddy's - ipafileshack — 2.0.3",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-0da40713ac542c651cb981c4c99d10a1f024bbda13cc1393f52aa2f25556d85d.ipa",
+          "size": 109301543,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Five Nights at Freddy's 2",
+      "bundleIdentifier": "com.scottgames.fnaf2",
+      "developerName": "Unknown",
+      "localizedDescription": "Five Nights at Freddy's 2 — 2.0.4",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-scottgames-fnaf2-bfa17bbd.png",
+      "version": "2.0.4",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Five Nights at Freddy's 2 — 2.0.4",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-fa3e4cef29f4545a83d4118feb351875e69a2fbdd9ec1452915105acb7336622.ipa",
+      "size": 116673579,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.0.4",
+          "buildVersion": "1",
+          "date": "2026-12-09",
+          "localizedDescription": "Five Nights at Freddy's 2 — 2.0.4",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-fa3e4cef29f4545a83d4118feb351875e69a2fbdd9ec1452915105acb7336622.ipa",
+          "size": 116673579,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Five Nights at Freddy's 3",
+      "bundleIdentifier": "com.scottgames.fivenights3",
+      "developerName": "Unknown",
+      "localizedDescription": "Five Nights at Freddy's 3 — 2.0.1",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-scottgames-fivenights3-885fff18.png",
+      "version": "2.0.1",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Five Nights at Freddy's 3 — 2.0.1",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-9d595164ab7396ff04e5d53603665c2c153aa066e134f6db75f4573203dd193c.ipa",
+      "size": 62119075,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.0.1",
+          "buildVersion": "2",
+          "date": "2026-12-09",
+          "localizedDescription": "Five Nights at Freddy's 3 — 2.0.1",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-9d595164ab7396ff04e5d53603665c2c153aa066e134f6db75f4573203dd193c.ipa",
+          "size": 62119075,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Sister Location",
+      "bundleIdentifier": "com.scottgames.sisterlocation",
+      "developerName": "Unknown",
+      "localizedDescription": "Sister Location — 2.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-scottgames-sisterlocation-654c85bc.png",
+      "version": "2.0",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Sister Location — 2.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-67924328ca9576ac67d8c92211b68e0919eac1d7cedb2d090fa0c43b05e8e75a.ipa",
+      "size": 324406440,
+      "minOSVersion": "8.0",
+      "versions": [
+        {
+          "version": "2.0",
+          "buildVersion": "4",
+          "date": "2026-12-09",
+          "localizedDescription": "Sister Location — 2.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-67924328ca9576ac67d8c92211b68e0919eac1d7cedb2d090fa0c43b05e8e75a.ipa",
+          "size": 324406440,
+          "minOSVersion": "8.0"
+        }
+      ]
+    },
+    {
+      "name": "Cartel Warfare ",
+      "bundleIdentifier": "com.gnarlygamestudio.modernshooter",
+      "developerName": "Unknown",
+      "localizedDescription": "Cartel Warfare  — 8.0.2",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-gnarlygamestudio-modernshooter-d2b200c3.png",
+      "version": "8.0.2",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Cartel Warfare  — 8.0.2",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-c1139903d1751e90e1de741c6ad1343da623ad28a75cf5746683856352a8af58.ipa",
+      "size": 496594985,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "8.0.2",
+          "buildVersion": "0",
+          "date": "2026-12-09",
+          "localizedDescription": "Cartel Warfare  — 8.0.2",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-c1139903d1751e90e1de741c6ad1343da623ad28a75cf5746683856352a8af58.ipa",
+          "size": 496594985,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "CapCut",
+      "bundleIdentifier": "com.lemon.lvoverseas",
+      "developerName": "Unknown",
+      "localizedDescription": "CapCut — 12.6.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-lemon-lvoverseas-09e1def5.png",
+      "version": "12.6.0",
+      "versionDate": "2026-12-09",
+      "versionDescription": "CapCut — 12.6.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-8e446e4863d1c18ea71127331d9741417fab59162d3406e7b4fef107445e50b8.ipa",
+      "size": 146589428,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "12.6.0",
+          "buildVersion": "9.0.0.20",
+          "date": "2026-12-09",
+          "localizedDescription": "CapCut — 12.6.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-8e446e4863d1c18ea71127331d9741417fab59162d3406e7b4fef107445e50b8.ipa",
+          "size": 146589428,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Limbus Company ",
+      "bundleIdentifier": "com.ProjectMoon.LimbusCompany",
+      "developerName": "Unknown",
+      "localizedDescription": "Limbus Company  — 1.69.1",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-projectmoon-limbuscompany-6902b892.png",
+      "version": "1.69.1",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Limbus Company  — 1.69.1",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-3eaa378d32f3279f47de6aa1cf39f34d1a877a5fc439d2bf1439447206c580b9.ipa",
+      "size": 547490796,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.69.1",
+          "buildVersion": "0",
+          "date": "2026-12-09",
+          "localizedDescription": "Limbus Company  — 1.69.1",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-3eaa378d32f3279f47de6aa1cf39f34d1a877a5fc439d2bf1439447206c580b9.ipa",
+          "size": 547490796,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Slice & Dice",
+      "bundleIdentifier": "com.com.tann.dice",
+      "developerName": "Unknown",
+      "localizedDescription": "Slice & Dice — 3.1.20",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-com-tann-dice-e688c3a7.png",
+      "version": "3.1.20",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Slice & Dice — 3.1.20",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-ac19a3ae6253351fb1418f0cde536b96f79481a17a5facd9179959e54a72fdc0.ipa",
+      "size": 83610542,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.1.20",
+          "buildVersion": "1",
+          "date": "2026-12-09",
+          "localizedDescription": "Slice & Dice — 3.1.20",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-ac19a3ae6253351fb1418f0cde536b96f79481a17a5facd9179959e54a72fdc0.ipa",
+          "size": 83610542,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Box Head: Zombies Must Die! Free Long - DVC IPA",
+      "bundleIdentifier": "com.panthera.boxheadzombiesmustdie",
+      "developerName": "Unknown",
+      "localizedDescription": "Box Head: Zombies Must Die! Free Long - DVC IPA — 3.5.4",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-panthera-boxheadzombiesmustdie-d4742944.png",
+      "version": "3.5.4",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Box Head: Zombies Must Die! Free Long - DVC IPA — 3.5.4",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-96e976986cf92eb258d4e8f0f83947d6e13f2517e1d6e4ebfa4248aff5bedace.ipa",
+      "size": 504905349,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.5.4",
+          "buildVersion": "0",
+          "date": "2026-12-09",
+          "localizedDescription": "Box Head: Zombies Must Die! Free Long - DVC IPA — 3.5.4",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-96e976986cf92eb258d4e8f0f83947d6e13f2517e1d6e4ebfa4248aff5bedace.ipa",
+          "size": 504905349,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Supernova Idle ",
+      "bundleIdentifier": "com.mobirix.supernova",
+      "developerName": "Unknown",
+      "localizedDescription": "Supernova Idle  — 1.0.6",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-mobirix-supernova-ee0f8bd4.png",
+      "version": "1.0.6",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Supernova Idle  — 1.0.6",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-6beb09eaf5f1c104aad6653866700701e69cdd02ed436f189d66a2e6466727b5.ipa",
+      "size": 232445870,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.6",
+          "buildVersion": "175",
+          "date": "2026-12-09",
+          "localizedDescription": "Supernova Idle  — 1.0.6",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-6beb09eaf5f1c104aad6653866700701e69cdd02ed436f189d66a2e6466727b5.ipa",
+          "size": 232445870,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Solo Knight - DVC IPA",
+      "bundleIdentifier": "com.Shimmer.SoloKnightIOS",
+      "developerName": "Unknown",
+      "localizedDescription": "Solo Knight - DVC IPA — 1.1.707",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-shimmer-soloknightios-39621245.png",
+      "version": "1.1.707",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Solo Knight - DVC IPA — 1.1.707",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-165d240ac37fc541de3deac4e0cb617d5436bc9aa132e1b87c41c2abbf0b5298.ipa",
+      "size": 627195636,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.1.707",
+          "buildVersion": "169",
+          "date": "2026-12-09",
+          "localizedDescription": "Solo Knight - DVC IPA — 1.1.707",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-165d240ac37fc541de3deac4e0cb617d5436bc9aa132e1b87c41c2abbf0b5298.ipa",
+          "size": 627195636,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "TV Shabakaty",
+      "bundleIdentifier": "com.shabakaty.tv3",
+      "developerName": "Unknown",
+      "localizedDescription": "TV Shabakaty — 3.2.1",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-shabakaty-tv3-0595b212.png",
+      "version": "3.2.1",
+      "versionDate": "2026-12-09",
+      "versionDescription": "TV Shabakaty — 3.2.1",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-1c997930addd13410d201da5034054136449a8a82234ca943e5f4e4bd3ccac47.ipa",
+      "size": 12404422,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.2.1",
+          "buildVersion": "4",
+          "date": "2026-12-09",
+          "localizedDescription": "TV Shabakaty — 3.2.1",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-1c997930addd13410d201da5034054136449a8a82234ca943e5f4e4bd3ccac47.ipa",
+          "size": 12404422,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Instagram",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "Unknown",
+      "localizedDescription": "Instagram — 359.0.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-burbn-instagram-27a8b279.png",
+      "version": "359.0.0",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Instagram — 359.0.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-b6c1e7089be62a3f474cd5cb4b154af0b15f85749539cefb85f59120132f5798.ipa",
+      "size": 149708102,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "359.0.0",
+          "buildVersion": "666576740",
+          "date": "2026-12-09",
+          "localizedDescription": "Instagram — 359.0.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-b6c1e7089be62a3f474cd5cb4b154af0b15f85749539cefb85f59120132f5798.ipa",
+          "size": 149708102,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Video Star",
+      "bundleIdentifier": "com.frontierdesign.videostar",
+      "developerName": "Unknown",
+      "localizedDescription": "Video Star — 14.4.2",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-frontierdesign-videostar-e776c460.png",
+      "version": "14.4.2",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Video Star — 14.4.2",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-db28715ba25ded18c09ba5b1bf6a02ca46b80f4adaccd7e27568fe856ed5c012.ipa",
+      "size": 548425245,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "14.4.2",
+          "buildVersion": "1825",
+          "date": "2026-12-09",
+          "localizedDescription": "Video Star — 14.4.2",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-db28715ba25ded18c09ba5b1bf6a02ca46b80f4adaccd7e27568fe856ed5c012.ipa",
+          "size": 548425245,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "ESign",
+      "bundleIdentifier": "p3.xyz.yyyue.esign",
+      "developerName": "Unknown",
+      "localizedDescription": "ESign — 5.0.2",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/p3-xyz-yyyue-esign-3ecac148.png",
+      "version": "5.0.2",
+      "versionDate": "2026-12-09",
+      "versionDescription": "ESign — 5.0.2",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-407fcbc1a6853638587ef917c149488dd22789005466e12c875a6c5aafd09f3c.ipa",
+      "size": 7506403,
+      "minOSVersion": "11.0",
+      "versions": [
+        {
+          "version": "5.0.2",
+          "buildVersion": "1",
+          "date": "2026-12-09",
+          "localizedDescription": "ESign — 5.0.2",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-407fcbc1a6853638587ef917c149488dd22789005466e12c875a6c5aafd09f3c.ipa",
+          "size": 7506403,
+          "minOSVersion": "11.0"
+        }
+      ]
+    },
+    {
+      "name": "GBox",
+      "bundleIdentifier": "com.ncs.gbox",
+      "developerName": "Unknown",
+      "localizedDescription": "GBox — 5.6.7",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-ncs-gbox-4e116d33.png",
+      "version": "5.6.7",
+      "versionDate": "2026-12-09",
+      "versionDescription": "GBox — 5.6.7",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-8a5c1296fe379b404735926220b285db4701797078e616dc9728407e9a1eec1c.ipa",
+      "size": 6762944,
+      "minOSVersion": "12.0",
+      "versions": [
+        {
+          "version": "5.6.7",
+          "buildVersion": "567",
+          "date": "2026-12-09",
+          "localizedDescription": "GBox — 5.6.7",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-8a5c1296fe379b404735926220b285db4701797078e616dc9728407e9a1eec1c.ipa",
+          "size": 6762944,
+          "minOSVersion": "12.0"
+        }
+      ]
+    },
+    {
+      "name": "Archero",
+      "bundleIdentifier": "com.habby.archero",
+      "developerName": "Unknown",
+      "localizedDescription": "Archero — 3.11.3",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-habby-archero-fb9f0c62.png",
+      "version": "3.11.3",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Archero — 3.11.3",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-76f776bc691e48ee6ccdd6aefa6ca370240c9a2c10cd0e47d425ba9011636268.ipa",
+      "size": 237416605,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.11.3",
+          "buildVersion": "48",
+          "date": "2026-12-09",
+          "localizedDescription": "Archero — 3.11.3",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-76f776bc691e48ee6ccdd6aefa6ca370240c9a2c10cd0e47d425ba9011636268.ipa",
+          "size": 237416605,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Homescapes - iOSGods.com",
+      "bundleIdentifier": "com.playrix.gardenscapes-sweethome",
+      "developerName": "Unknown",
+      "localizedDescription": "Homescapes - iOSGods.com — 8.5.600",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-playrix-gardenscapes-sweethome-bb4fa2cd.png",
+      "version": "8.5.600",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Homescapes - iOSGods.com — 8.5.600",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-bd8a15344b6011627831139183e8c479b13709142ce6e6b2c7f92fe14dd1df9c.ipa",
+      "size": 198846112,
+      "minOSVersion": "12.0",
+      "versions": [
+        {
+          "version": "8.5.600",
+          "buildVersion": "10100067",
+          "date": "2026-12-09",
+          "localizedDescription": "Homescapes - iOSGods.com — 8.5.600",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-bd8a15344b6011627831139183e8c479b13709142ce6e6b2c7f92fe14dd1df9c.ipa",
+          "size": 198846112,
+          "minOSVersion": "12.0"
+        }
+      ]
+    },
+    {
+      "name": "My Café - @ipafilescr",
+      "bundleIdentifier": "com.Melesta.MyCafe",
+      "developerName": "Unknown",
+      "localizedDescription": "My Café - @ipafilescr — 2023081.1.427",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-melesta-mycafe-9c68598b.png",
+      "version": "2023081.1.427",
+      "versionDate": "2026-12-09",
+      "versionDescription": "My Café - @ipafilescr — 2023081.1.427",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-ddbe6e344828f6e338132a5bc7f3252f3a69cd1d5eb962d17c31a22ca4c18877.ipa",
+      "size": 446687982,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2023081.1.427",
+          "buildVersion": "683",
+          "date": "2026-12-09",
+          "localizedDescription": "My Café - @ipafilescr — 2023081.1.427",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-ddbe6e344828f6e338132a5bc7f3252f3a69cd1d5eb962d17c31a22ca4c18877.ipa",
+          "size": 446687982,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "MyLittlePony - iOSGods.com",
+      "bundleIdentifier": "com.gameloft.mylittlepony",
+      "developerName": "Unknown",
+      "localizedDescription": "MyLittlePony - iOSGods.com — 10.6.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-gameloft-mylittlepony-ca99dcd2.png",
+      "version": "10.6.0",
+      "versionDate": "2026-12-09",
+      "versionDescription": "MyLittlePony - iOSGods.com — 10.6.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-c177a12561bb24b9aebca72c03f55e7341ead592ae68a3407320348b2de0b1bc.ipa",
+      "size": 2084775587,
+      "minOSVersion": "11.0",
+      "versions": [
+        {
+          "version": "10.6.0",
+          "buildVersion": "10.10.20.0102",
+          "date": "2026-12-09",
+          "localizedDescription": "MyLittlePony - iOSGods.com — 10.6.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-c177a12561bb24b9aebca72c03f55e7341ead592ae68a3407320348b2de0b1bc.ipa",
+          "size": 2084775587,
+          "minOSVersion": "11.0"
+        }
+      ]
+    },
+    {
+      "name": "FiveCity Beta",
+      "bundleIdentifier": "lum.five.city.beta",
+      "developerName": "Unknown",
+      "localizedDescription": "FiveCity Beta — 2.40.304-BETA",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/lum-five-city-beta-5a8af190.png",
+      "version": "2.40.304-BETA",
+      "versionDate": "2026-12-11",
+      "versionDescription": "FiveCity Beta — 2.40.304-BETA",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-736ede128b252fe2cf47f70d2b447854c7944030bc7027cb5eb5ee8ea778befe.ipa",
+      "size": 33050525,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.40.304-BETA",
+          "buildVersion": "2",
+          "date": "2026-12-11",
+          "localizedDescription": "FiveCity Beta — 2.40.304-BETA",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-736ede128b252fe2cf47f70d2b447854c7944030bc7027cb5eb5ee8ea778befe.ipa",
+          "size": 33050525,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Forza Horizen 2",
+      "bundleIdentifier": "com.fh2recomp.fh2",
+      "developerName": "Unknown",
+      "localizedDescription": "Forza Horizen 2 — 1.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/com-fh2recomp-fh2-54508d1f.png",
+      "version": "1.0",
+      "versionDate": "2026-12-11",
+      "versionDescription": "Forza Horizen 2 — 1.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-66cba3cc45e487de4812fe646f5940eb60c6d265ba86ed31540b7b37d690c1d4.ipa",
+      "size": 58610321,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1.0",
+          "date": "2026-12-11",
+          "localizedDescription": "Forza Horizen 2 — 1.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-66cba3cc45e487de4812fe646f5940eb60c6d265ba86ed31540b7b37d690c1d4.ipa",
+          "size": 58610321,
           "minOSVersion": "10.0"
         }
       ]
