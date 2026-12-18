@@ -3129,6 +3129,30 @@
           "minOSVersion": "10.0"
         }
       ]
+    },
+    {
+      "name": "Cinemana",
+      "bundleIdentifier": "RYJCAST55J.com.shabakaty.cinemanaa",
+      "developerName": "Unknown",
+      "localizedDescription": "Cinemana — 4.1.0",
+      "iconURL": "https://raw.githubusercontent.com/ufuq-official/ipa/main/icons/ryjcast55j-com-shabakaty-cinemanaa-1937b811.png",
+      "version": "4.1.0",
+      "versionDate": "2026-12-18",
+      "versionDescription": "Cinemana — 4.1.0",
+      "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-f6f2748bdfd0b3fbe2a9fd9a3fac84bb1cc49a8adcbd0966a1133e935357a2de.ipa",
+      "size": 48653683,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "4.1.0",
+          "buildVersion": "8",
+          "date": "2026-12-18",
+          "localizedDescription": "Cinemana — 4.1.0",
+          "downloadURL": "https://github.com/ufuq-official/ipa/releases/download/initial/ufuq-f6f2748bdfd0b3fbe2a9fd9a3fac84bb1cc49a8adcbd0966a1133e935357a2de.ipa",
+          "size": 48653683,
+          "minOSVersion": "10.0"
+        }
+      ]
     }
   ],
   "news": []
