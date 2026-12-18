@@ -17,3 +17,6 @@ The Windows launcher has not been end-to-end tested on the user's PC. If sync fa
 
 ## v1.2
 Streams original IPA via Windows curl, avoiding temporary multi-GB copies and duplicate local hashing. Displays curl upload percentage, retries unverified uploads up to four attempts, checks server SHA-256 and size, skips verified duplicates across paginated assets, and continues after invalid archives. GitHub upload is not resumable; retries start from byte zero. Each file must be smaller than 2 GiB. Network speed is not guaranteed. Windows and live upload tests are still required. Only publish files you are authorized to distribute.
+
+## v1.2.4
+Reads every page of release assets in Windows PowerShell 5.1. Before, only the first 100 assets (sorted by name) were read: an upload whose name sorted after them looked unverified, was sent again, GitHub answered HTTP 422 (already_exists), and the catalog sync was not requested although the file was published. Re-running v1.2.4 on such a file reports it as already present and requests the sync. An unfinished earlier upload of the same file (state `starter`, same SHA-256 name and same size) is removed before the file is sent again, so an interrupted upload can be retried. A rejected upload now shows GitHub's reason next to the HTTP code.
