@@ -38,11 +38,18 @@ function Read-GhApi {
     }
     throw 'NETWORK_STOP: GitHub API remains unavailable. Batch paused; reselect files after reconnecting. Verified assets will be skipped.'
 }
+function ConvertFrom-JsonArray([string]$Json) {
+    # Windows PowerShell 5.1 (used by the launcher) returns a whole JSON array as ONE object, so
+    # @(... | ConvertFrom-Json) had a single element and only the first page of assets was ever read.
+    # Assigning first and unrolling here gives the same rows in Windows PowerShell 5.1 and PowerShell 7.
+    $parsed = ConvertFrom-Json -InputObject $Json
+    foreach ($row in @($parsed)) { if ($null -ne $row) { $row } }
+}
 function Get-Assets {
     $page = 1
     do {
-        $rows = @((Read-GhApi "repos/$Repo/releases/$script:ReleaseId/assets?per_page=100&page=$page" | Out-String) | ConvertFrom-Json)
-        foreach ($row in $rows) { if ($null -ne $row) { $row } }
+        $rows = @(ConvertFrom-JsonArray (Read-GhApi "repos/$Repo/releases/$script:ReleaseId/assets?per_page=100&page=$page" | Out-String))
+        foreach ($row in $rows) { $row }
         $page++
     } while ($rows.Count -eq 100)
 }
@@ -57,8 +64,11 @@ function Send-IPA($item,$hash,$asset) {
             if (Find-VerifiedAsset $rows $hash $item.Length) { return }
             $collision = $rows | Where-Object { $_.name -eq $asset } | Select-Object -First 1
             if ($collision) {
-                if ($collision.state -eq 'starter' -and [long]$collision.size -eq 0) {
-                    # Only remove an empty failed upload with our exact content-addressed name.
+                if ($collision.state -eq 'starter' -and ([long]$collision.size -eq 0 -or [long]$collision.size -eq $item.Length)) {
+                    # Only remove an unfinished upload of this exact file: the name is its SHA-256 and the size is
+                    # empty or the same. GitHub never serves a 'starter' asset, and an interrupted upload keeps the
+                    # full declared size, so without this a broken upload could never be retried.
+                    Write-Host "Removing an unfinished earlier upload of $($item.Name)" -ForegroundColor Yellow
                     Run-Gh api --method DELETE "repos/$Repo/releases/assets/$($collision.id)" | Out-Null
                 } else { throw 'Asset name already exists but checksum could not be verified; no overwrite performed.' }
             }
@@ -72,7 +82,16 @@ function Send-IPA($item,$hash,$asset) {
             if ($curlExit -in @(2,3,26)) { throw "Local curl argument or file read error ($curlExit). Check the file path; retrying will not help." }
             $rows = @(Get-Assets)
             if (Find-VerifiedAsset $rows $hash $item.Length) { return }
-            if ($code -in @('401','403','404','413','422') -and $curlExit -eq 0) { throw "GitHub rejected upload (HTTP $code). Check permissions, size or asset conflict." }
+            if ($code -in @('401','403','404','413','422') -and $curlExit -eq 0) {
+                # Show GitHub's own reason (for example "already_exists") next to the status code.
+                $reason = ''
+                try {
+                    $answer = Get-Content -LiteralPath $response -Raw | ConvertFrom-Json
+                    $reason = ((@($answer.message) + @($answer.errors | ForEach-Object { $_.code })) | Where-Object { $_ }) -join ', '
+                } catch { }
+                if ($reason) { $reason = ": $reason" }
+                throw "GitHub rejected upload (HTTP $code$reason). Check permissions, size or asset conflict."
+            }
             if ($attempt -lt 4) {
                 $delay = 10 * $attempt
                 Write-Host "Upload not verified (HTTP $code, curl $curlExit). Retrying in $delay seconds." -ForegroundColor Yellow
@@ -96,7 +115,7 @@ function Select-IPA {
 }
 try {
     $Host.UI.RawUI.WindowTitle = 'Ufuq IPA Uploader'
-    Write-Host 'Ufuq IPA Uploader v1.2.3 | ufuq-official/ipa' -ForegroundColor Cyan
+    Write-Host 'Ufuq IPA Uploader v1.2.4 | ufuq-official/ipa' -ForegroundColor Cyan
     if (-not $Files) { $Files = @(Select-IPA) }
     if (-not $Files) { Write-Host 'No files selected.'; exit 0 }
     $confirm = [System.Windows.Forms.MessageBox]::Show("These IPA files will be published publicly on GitHub. Continue only if you are authorized to distribute every selected file.","Confirm publication",'YesNo','Warning')
