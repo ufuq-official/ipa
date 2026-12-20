@@ -20,3 +20,32 @@ jobs:
           if ($errors.Count) { $errors; exit 1 }
           curl.exe --version
           if ($LASTEXITCODE -ne 0) { exit 1 }
+      - name: Every page of release assets is read (Windows PowerShell 5.1)
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $tokens = $null
+          $errors = $null
+          $ast = [System.Management.Automation.Language.Parser]::ParseFile((Join-Path $pwd 'uploader/Ufuq-IPA-Uploader.ps1'), [ref]$tokens, [ref]$errors)
+          foreach ($name in 'ConvertFrom-JsonArray', 'Get-Assets') {
+            $fn = $ast.Find({ param($n) $n -is [System.Management.Automation.Language.FunctionDefinitionAst] -and $n.Name -eq $name }, $true)
+            if (-not $fn) { throw "$name not found in the uploader" }
+            . ([scriptblock]::Create($fn.Extent.Text))
+          }
+          Write-Host "PowerShell $($PSVersionTable.PSVersion): the old @(... | ConvertFrom-Json) gave $(@('[1,2]' | ConvertFrom-Json).Count) row(s) for a 2-item array"
+          # A fake release with 144 assets, served 100 per page like the GitHub API.
+          $Repo = 'test/test'
+          $script:ReleaseId = 1
+          function Read-GhApi([string]$Endpoint) {
+            $page = [int]([regex]::Match($Endpoint, 'page=(\d+)$').Groups[1].Value)
+            $first = ($page - 1) * 100 + 1
+            $last = [Math]::Min(144, $page * 100)
+            if ($first -gt $last) { return '[]' }
+            '[' + (($first..$last | ForEach-Object { '{"id":' + $_ + ',"name":"a' + $_ + '","state":"uploaded"}' }) -join ',') + ']'
+          }
+          $rows = @(Get-Assets)
+          if ($rows.Count -ne 144) { throw "Expected 144 assets, got $($rows.Count)" }
+          if ($rows[143].id -ne 144) { throw 'The second page was not read' }
+          if (@(ConvertFrom-JsonArray '[]').Count -ne 0) { throw 'An empty page must give no rows' }
+          if (@(ConvertFrom-JsonArray '[{"id":1}]').Count -ne 1) { throw 'A one-item page must give one row' }
+          Write-Host 'All 144 assets were read.'
